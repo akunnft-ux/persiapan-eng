@@ -1,0 +1,1772 @@
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EngLab Grade 8 — Belajar & Kuis Bahasa Inggris Interaktif</title>
+    <meta name="description" content="EngLab Grade 8: persiapan ujian Bahasa Inggris Kelas VIII Semester Ganjil 2026/2027 dengan 15 topik materi bergambar, lab grammar &amp; numerasi, serta 50 soal latihan berpembahasan.">
+    <meta name="theme-color" content="#4f46e5">
+    <meta name="color-scheme" content="light dark">
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%234f46e5'/%3E%3Ctext x='32' y='43' font-family='Arial,sans-serif' font-size='24' font-weight='bold' text-anchor='middle' fill='%23ffffff'%3EEN%3C/text%3E%3C/svg%3E">
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts: Inter & Plus Jakarta Sans -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
+    <script>
+        tailwind.config = {
+            darkMode: 'class',
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                        display: ['Plus Jakarta Sans', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            -webkit-tap-highlight-color: transparent;
+        }
+        h1, h2, h3, h4, .font-display {
+            font-family: 'Plus Jakarta Sans', sans-serif;
+        }
+        .glass-card {
+            backdrop-filter: blur(10px);
+        }
+        .no-scrollbar::-webkit-scrollbar {
+            display: none;
+        }
+        .no-scrollbar {
+            -ms-overflow-style: none;
+            scrollbar-width: none;
+        }
+    </style>
+</head>
+<body class="bg-slate-50 text-slate-800 dark:bg-slate-950 dark:text-slate-100 transition-colors duration-300 min-h-screen flex flex-col">
+
+    <!-- NAVBAR ATAS -->
+    <header class="sticky top-0 z-40 bg-white/90 dark:bg-slate-900/90 glass-card border-b border-slate-200 dark:border-slate-800">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex items-center justify-between h-16 gap-3">
+                <!-- Brand -->
+                <div class="flex items-center gap-3 min-w-0">
+                    <div class="w-10 h-10 rounded-xl bg-gradient-to-br from-indigo-600 to-blue-600 flex items-center justify-center text-white font-display font-extrabold text-lg shadow-md shrink-0">
+                        EN
+                    </div>
+                    <div class="truncate">
+                        <span class="font-display font-extrabold text-base sm:text-lg tracking-tight text-slate-900 dark:text-white">EngLab Grade 8</span>
+                        <span class="hidden sm:inline-block ml-2 text-xs font-semibold px-2.5 py-0.5 rounded-full bg-indigo-100 text-indigo-700 dark:bg-indigo-900/50 dark:text-indigo-300">Semester Ganjil 2026/2027</span>
+                    </div>
+                </div>
+
+                <!-- Target Penguasaan -->
+                <div class="flex items-center gap-3 sm:gap-4">
+                    <div class="hidden md:flex flex-col items-end">
+                        <div class="flex items-center gap-1.5 text-xs font-semibold">
+                            <span class="text-slate-500 dark:text-slate-400">Penguasaan Materi (Target ≥90%):</span>
+                            <span id="headerMasteryText" class="font-bold text-indigo-600 dark:text-indigo-400">0%</span>
+                        </div>
+                        <div class="w-40 h-2 bg-slate-200 dark:bg-slate-700 rounded-full overflow-hidden mt-1">
+                            <div id="headerMasteryBar" class="h-full bg-gradient-to-r from-amber-400 via-blue-500 to-emerald-500 transition-all duration-500" style="width: 0%"></div>
+                        </div>
+                    </div>
+
+                    <!-- Toggle Dark Mode -->
+                    <button id="themeToggleBtn" type="button" aria-label="Ganti tema gelap atau terang" class="p-2.5 rounded-xl bg-slate-100 hover:bg-slate-200 dark:bg-slate-800 dark:hover:bg-slate-700 text-slate-700 dark:text-slate-200 transition">
+                        <svg class="w-5 h-5 hidden dark:block" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" d="M12 3v1m0 16v1m9-9h-1M4 12H3m15.364 6.364l-.707-.707M6.343 6.343l-.707-.707m12.728 0l-.707.707M6.343 17.657l-.707.707M16 12a4 4 0 11-8 0 4 4 0 018 0z" />
+                        </svg>
+                        <svg class="w-5 h-5 block dark:hidden" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" d="M20.354 15.354A9 9 0 018.646 3.646 9.003 9.003 0 0012 21a9.003 9.003 0 008.354-5.646z" />
+                        </svg>
+                    </button>
+                </div>
+            </div>
+
+            <!-- Navigasi Tab Utama -->
+            <nav class="flex items-center gap-1.5 py-2 overflow-x-auto no-scrollbar border-t border-slate-100 dark:border-slate-800/70">
+                <button data-tab="dashboard" class="nav-tab active flex items-center gap-2 px-3.5 py-2 rounded-xl text-xs sm:text-sm font-semibold whitespace-nowrap transition bg-indigo-600 text-white shadow-sm">
+                    <span>🏠</span> Beranda &amp; Peta Belajar
+                </button>
+                <button data-tab="materi" class="nav-tab flex items-center gap-2 px-3.5 py-2 rounded-xl text-xs sm:text-sm font-semibold whitespace-nowrap transition text-slate-600 dark:text-slate-300 hover:bg-slate-100 dark:hover:bg-slate-800">
+                    <span>📚</span> Materi &amp; Tips Cepat (3 Unit)
+                </button>
+                <button data-tab="lab" class="nav-tab flex items-center gap-2 px-3.5 py-2 rounded-xl text-xs sm:text-sm font-semibold whitespace-nowrap transition text-slate-600 dark:text-slate-300 hover:bg-slate-100 dark:hover:bg-slate-800">
+                    <span>⚡</span> Lab Tenses &amp; Numerasi
+                </button>
+                <button data-tab="kuis" class="nav-tab flex items-center gap-2 px-3.5 py-2 rounded-xl text-xs sm:text-sm font-semibold whitespace-nowrap transition text-slate-600 dark:text-slate-300 hover:bg-slate-100 dark:hover:bg-slate-800">
+                    <span>🎯</span> Kuis Lengkap (50 Soal)
+                </button>
+            </nav>
+        </div>
+    </header>
+
+    <!-- KONTEN UTAMA -->
+    <main class="flex-1 max-w-7xl w-full mx-auto px-4 sm:px-6 lg:px-8 py-6 sm:py-8 space-y-8">
+
+        <!-- ========================================================= -->
+        <!-- TAB 1: BERANDA & PETA BELAJAR                             -->
+        <!-- ========================================================= -->
+        <section id="tab-dashboard" class="tab-panel space-y-6">
+            <!-- Hero Banner -->
+            <div class="rounded-3xl bg-gradient-to-br from-indigo-600 via-blue-600 to-sky-600 text-white p-6 sm:p-8 shadow-lg relative overflow-hidden">
+                <div class="relative z-10 grid grid-cols-1 lg:grid-cols-12 gap-6 items-center">
+                    <div class="lg:col-span-8 space-y-3">
+                        <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-white/15 text-xs font-semibold backdrop-blur-sm">
+                            <span>🇬🇧</span> Bahasa Inggris Kelas VIII • Persiapan Ujian Semester Ganjil
+                        </div>
+                        <h1 class="font-display text-2xl sm:text-4xl font-extrabold leading-tight">
+                            Kuasai 3 Unit Utama &amp; Raih Nilai ≥ 90% dengan Mudah!
+                        </h1>
+                        <p class="text-indigo-50 text-sm sm:text-base max-w-2xl leading-relaxed">
+                            Pelajari inti materi bergambar untuk <strong>Unit 1: Celebrating Independence Day</strong>, <strong>Unit 2: Kindness Begins With Me</strong>, dan <strong>Unit 3: Love Our World</strong>. Dilengkapi tips cepat memahami teks, hitungan numerasi tabel, grammar, serta 50 soal latihan lengkap!
+                        </p>
+                        <div class="flex flex-wrap gap-3 pt-2">
+                            <button onclick="switchTab('materi')" class="px-5 py-2.5 rounded-xl bg-white text-indigo-700 font-bold text-sm hover:bg-indigo-50 transition shadow">
+                                Mulai Baca Materi →
+                            </button>
+                            <button onclick="switchTab('kuis')" class="px-5 py-2.5 rounded-xl bg-indigo-950/40 hover:bg-indigo-950/60 text-white border border-white/25 font-bold text-sm transition">
+                                Kerjakan Kuis 50 Soal
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- Kartu Progres Target 90% -->
+                    <div class="lg:col-span-4 bg-white/10 backdrop-blur-md border border-white/20 rounded-2xl p-5 space-y-4">
+                        <div class="flex items-center justify-between">
+                            <span class="text-xs font-bold uppercase tracking-wider text-indigo-100">Target Kesiapan</span>
+                            <span id="dashBadgeStatus" class="px-2.5 py-0.5 rounded-full text-xs font-bold bg-amber-300 text-slate-900">Mulai Belajar</span>
+                        </div>
+                        <div class="flex items-baseline gap-2">
+                            <span id="dashMasteryPercent" class="text-4xl sm:text-5xl font-display font-extrabold">0%</span>
+                            <span class="text-xs text-indigo-100">/ target ≥ 90%</span>
+                        </div>
+                        <div class="w-full h-3 bg-black/25 rounded-full overflow-hidden">
+                            <div id="dashMasteryBar" class="h-full bg-amber-300 transition-all duration-500" style="width: 0%"></div>
+                        </div>
+                        <div class="grid grid-cols-2 gap-2 pt-1 text-xs">
+                            <div class="bg-black/20 rounded-xl p-2.5">
+                                <div class="text-indigo-100">Topik Dipelajari</div>
+                                <div id="dashReadCount" class="text-base font-bold mt-0.5">0 / 15</div>
+                            </div>
+                            <div class="bg-black/20 rounded-xl p-2.5">
+                                <div class="text-indigo-100">Skor Kuis Terbaik</div>
+                                <div id="dashBestQuiz" class="text-base font-bold mt-0.5">0%</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 3 Pilar Materi Utama -->
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-5">
+                <div onclick="filterAndOpenTopic('Unit 1')" class="cursor-pointer group bg-white dark:bg-slate-900 rounded-2xl p-5 border border-slate-200 dark:border-slate-800 hover:border-rose-400 shadow-sm transition space-y-3">
+                    <div class="flex items-center justify-between">
+                        <span class="px-3 py-1 rounded-full text-xs font-bold bg-rose-100 dark:bg-rose-900/40 text-rose-700 dark:text-rose-300">Unit 1 • Soal 1–17</span>
+                        <span class="text-xl">🇮🇩</span>
+                    </div>
+                    <h3 class="font-display font-bold text-lg group-hover:text-rose-600 dark:group-hover:text-rose-400 transition">Celebrating Independence Day</h3>
+                    <p class="text-sm text-slate-600 dark:text-slate-400">Announcement lomba, hitung durasi &amp; biaya, Recount Text, tabel poin kelas, Congratulations, Invitation, dan Simple Past Tense.</p>
+                </div>
+
+                <div onclick="filterAndOpenTopic('Unit 2')" class="cursor-pointer group bg-white dark:bg-slate-900 rounded-2xl p-5 border border-slate-200 dark:border-slate-800 hover:border-amber-400 shadow-sm transition space-y-3">
+                    <div class="flex items-center justify-between">
+                        <span class="px-3 py-1 rounded-full text-xs font-bold bg-amber-100 dark:bg-amber-900/40 text-amber-700 dark:text-amber-300">Unit 2 • Soal 18–34</span>
+                        <span class="text-xl">🤝</span>
+                    </div>
+                    <h3 class="font-display font-bold text-lg group-hover:text-amber-600 dark:group-hover:text-amber-400 transition">Kindness Begins With Me</h3>
+                    <p class="text-sm text-slate-600 dark:text-slate-400">Narrative Text (The Lunch Box), tabel Kindness Week (persen &amp; pecahan), Gratitude, Offering Help, Apologizing, Present Continuous, &amp; Poster Stop Bullying.</p>
+                </div>
+
+                <div onclick="filterAndOpenTopic('Unit 3')" class="cursor-pointer group bg-white dark:bg-slate-900 rounded-2xl p-5 border border-slate-200 dark:border-slate-800 hover:border-emerald-400 shadow-sm transition space-y-3">
+                    <div class="flex items-center justify-between">
+                        <span class="px-3 py-1 rounded-full text-xs font-bold bg-emerald-100 dark:bg-emerald-900/40 text-emerald-700 dark:text-emerald-300">Unit 3 • Soal 35–50</span>
+                        <span class="text-xl">🌍</span>
+                    </div>
+                    <h3 class="font-display font-bold text-lg group-hover:text-emerald-600 dark:group-hover:text-emerald-400 transition">Love Our World</h3>
+                    <p class="text-sm text-slate-600 dark:text-slate-400">Teks Plastic Waste, tabel Waste Bank (rata-rata &amp; persen kenaikan), Procedure Text membuat pot (konversi gram ke kg), Suggestion (Should), &amp; Campaign Speech.</p>
+                </div>
+            </div>
+
+            <!-- Peta 15 Kartu Materi Ringkas -->
+            <div class="bg-white dark:bg-slate-900 rounded-3xl p-5 sm:p-6 border border-slate-200 dark:border-slate-800 shadow-sm">
+                <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 mb-5">
+                    <div>
+                        <h2 class="font-display text-xl font-bold">Peta Topik Belajar Bahasa Inggris</h2>
+                        <p class="text-sm text-slate-500 dark:text-slate-400">Klik topik mana saja untuk melihat ilustrasi, ringkasan materi, dan tips cepat menghafal.</p>
+                    </div>
+                </div>
+                <div id="gridTopicMap" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-3">
+                    <!-- Diisi via JS -->
+                </div>
+            </div>
+        </section>
+
+        <!-- ========================================================= -->
+        <!-- TAB 2: MATERI BERGAMBAR & TIPS CEPAT                      -->
+        <!-- ========================================================= -->
+        <section id="tab-materi" class="tab-panel hidden space-y-6">
+            <!-- Filter Unit & Pencarian -->
+            <div class="bg-white dark:bg-slate-900 rounded-2xl p-4 sm:p-5 border border-slate-200 dark:border-slate-800 shadow-sm flex flex-col lg:flex-row gap-4 items-stretch lg:items-center justify-between">
+                <div class="flex flex-wrap gap-2" id="unitFilterButtons">
+                    <button data-unit="ALL" class="unit-btn active px-3.5 py-1.5 rounded-xl text-xs sm:text-sm font-semibold bg-indigo-600 text-white transition">Semua Topik (15)</button>
+                    <button data-unit="Unit 1" class="unit-btn px-3.5 py-1.5 rounded-xl text-xs sm:text-sm font-semibold bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-300 hover:bg-slate-200 dark:hover:bg-slate-700 transition">🇮🇩 Unit 1: Independence Day</button>
+                    <button data-unit="Unit 2" class="unit-btn px-3.5 py-1.5 rounded-xl text-xs sm:text-sm font-semibold bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-300 hover:bg-slate-200 dark:hover:bg-slate-700 transition">🤝 Unit 2: Kindness</button>
+                    <button data-unit="Unit 3" class="unit-btn px-3.5 py-1.5 rounded-xl text-xs sm:text-sm font-semibold bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-300 hover:bg-slate-200 dark:hover:bg-slate-700 transition">🌍 Unit 3: Love Our World</button>
+                </div>
+
+                <div class="relative w-full lg:w-72">
+                    <input id="searchMateriInput" type="text" placeholder="Cari materi (misal: past tense, poster, waste)..." class="w-full pl-9 pr-4 py-2 rounded-xl bg-slate-100 dark:bg-slate-800 border border-slate-200 dark:border-slate-700 text-sm focus:outline-none focus:ring-2 focus:ring-indigo-500">
+                    <svg class="w-4 h-4 text-slate-400 absolute left-3 top-3" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z" />
+                    </svg>
+                </div>
+            </div>
+
+            <!-- Kartu Materi -->
+            <div id="materiCardsContainer" class="grid grid-cols-1 md:grid-cols-2 gap-5">
+                <!-- Diisi via JS -->
+            </div>
+        </section>
+
+        <!-- ========================================================= -->
+        <!-- TAB 3: LAB INTERAKTIF TENSES, DIALOG & NUMERASI           -->
+        <!-- ========================================================= -->
+        <section id="tab-lab" class="tab-panel hidden space-y-8">
+            <div class="bg-white dark:bg-slate-900 rounded-3xl p-5 sm:p-6 border border-slate-200 dark:border-slate-800 shadow-sm">
+                <h2 class="font-display text-2xl font-bold mb-1">⚡ Lab Praktik Bahasa Inggris &amp; Numerasi</h2>
+                <p class="text-sm text-slate-500 dark:text-slate-400">Latih langsung pola kalimat penting (Past Tense, Present Continuous, Should) serta hitungan tabel dan durasi yang sering keluar di ujian.</p>
+            </div>
+
+            <!-- LAB 1: GRAMMAR SWITCHER (Past Tense, Present Continuous, Should) -->
+            <div class="bg-white dark:bg-slate-900 rounded-3xl p-5 sm:p-6 border border-slate-200 dark:border-slate-800 shadow-sm space-y-5">
+                <div class="border-b border-slate-100 dark:border-slate-800 pb-4">
+                    <span class="text-xs font-bold uppercase tracking-wider text-indigo-600 dark:text-indigo-400">Lab 1 • Grammar Booster</span>
+                    <h3 class="font-display text-xl font-bold">Simulasi Pola Kalimat Ujian (Verb &amp; Modal Checker)</h3>
+                </div>
+
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-4">
+                    <!-- Simple Past -->
+                    <div class="p-4 rounded-2xl bg-rose-50/60 dark:bg-rose-950/20 border border-rose-200 dark:border-rose-800/60 space-y-3">
+                        <div class="font-bold text-rose-800 dark:text-rose-300 text-sm">1. Simple Past Tense (Waktu Lampau)</div>
+                        <p class="text-xs text-slate-600 dark:text-slate-300">Penanda waktu: <em>yesterday, last week, on August 17th, ago</em>. Gunakan <strong>Verb 2</strong>!</p>
+                        <div class="p-3 rounded-xl bg-white dark:bg-slate-900 text-xs space-y-1.5">
+                            <div>• win → <strong>won</strong> (menang)</div>
+                            <div>• join → <strong>joined</strong> (mengikuti)</div>
+                            <div>• run → <strong>ran</strong> (berlari)</div>
+                            <div>• participate → <strong>participated</strong></div>
+                        </div>
+                    </div>
+
+                    <!-- Present Continuous -->
+                    <div class="p-4 rounded-2xl bg-amber-50/60 dark:bg-amber-950/20 border border-amber-200 dark:border-amber-800/60 space-y-3">
+                        <div class="font-bold text-amber-800 dark:text-amber-300 text-sm">2. Present Continuous (Sedang Terjadi)</div>
+                        <p class="text-xs text-slate-600 dark:text-slate-300">Penanda waktu: <em>now, right now, at the moment, Look!</em>. Rumus: <strong>am/is/are + V-ing</strong>.</p>
+                        <div class="p-3 rounded-xl bg-white dark:bg-slate-900 text-xs space-y-1.5">
+                            <div>• I + <strong>am helping</strong></div>
+                            <div>• She / He / Budi + <strong>is sharing</strong></div>
+                            <div>• They / We / Students + <strong>are cleaning</strong></div>
+                        </div>
+                    </div>
+
+                    <!-- Modal Should / Shouldn't -->
+                    <div class="p-4 rounded-2xl bg-emerald-50/60 dark:bg-emerald-950/20 border border-emerald-200 dark:border-emerald-800/60 space-y-3">
+                        <div class="font-bold text-emerald-800 dark:text-emerald-300 text-sm">3. Modal Should / Shouldn't (Saran)</div>
+                        <p class="text-xs text-slate-600 dark:text-slate-300">Setelah <em>should / shouldn't</em> selalu diikuti <strong>Verb 1 dasar</strong> (tanpa -s / -ed / -ing).</p>
+                        <div class="p-3 rounded-xl bg-white dark:bg-slate-900 text-xs space-y-1.5">
+                            <div>• We <strong>should reduce</strong> plastic waste.</div>
+                            <div>• We <strong>shouldn't bully</strong> our friends.</div>
+                            <div>• You <strong>should bring</strong> a reusable bottle.</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- LAB 2: SIMULATOR HITUNGAN NUMERASI BAHASA INGGRIS -->
+            <div class="bg-white dark:bg-slate-900 rounded-3xl p-5 sm:p-6 border border-slate-200 dark:border-slate-800 shadow-sm space-y-5">
+                <div class="border-b border-slate-100 dark:border-slate-800 pb-4">
+                    <span class="text-xs font-bold uppercase tracking-wider text-indigo-600 dark:text-indigo-400">Lab 2 • Numerasi dalam Teks</span>
+                    <h3 class="font-display text-xl font-bold">Kalkulator Cepat Soal Numerasi (Durasi, Persen &amp; Konversi)</h3>
+                </div>
+
+                <div class="grid grid-cols-1 lg:grid-cols-2 gap-6">
+                    <!-- Kalkulator Durasi Lomba -->
+                    <div class="p-5 rounded-2xl bg-slate-50 dark:bg-slate-800/60 border border-slate-200 dark:border-slate-700 space-y-3">
+                        <h4 class="font-bold text-base">⏱️ Hitung Durasi Kegiatan (Jam → Menit)</h4>
+                        <p class="text-xs text-slate-500 dark:text-slate-400">Sering muncul di teks jadwal lomba HUT RI (misal: 08.15 – 09.45).</p>
+                        <div class="grid grid-cols-2 gap-3">
+                            <div>
+                                <label class="text-xs font-semibold block mb-1">Jam Mulai</label>
+                                <input id="startTimeInput" type="time" value="08:15" class="w-full px-3 py-2 rounded-xl bg-white dark:bg-slate-900 border border-slate-300 dark:border-slate-700 text-sm font-semibold">
+                            </div>
+                            <div>
+                                <label class="text-xs font-semibold block mb-1">Jam Selesai</label>
+                                <input id="endTimeInput" type="time" value="09:45" class="w-full px-3 py-2 rounded-xl bg-white dark:bg-slate-900 border border-slate-300 dark:border-slate-700 text-sm font-semibold">
+                            </div>
+                        </div>
+                        <div id="durationResultBox" class="p-3 rounded-xl bg-indigo-100/80 dark:bg-indigo-950/50 text-indigo-900 dark:text-indigo-200 text-sm font-bold">
+                            Durasi: 1 jam 30 menit = 90 menit
+                        </div>
+                    </div>
+
+                    <!-- Kalkulator Persentase & Konversi Gram -> Kg -->
+                    <div class="p-5 rounded-2xl bg-slate-50 dark:bg-slate-800/60 border border-slate-200 dark:border-slate-700 space-y-3">
+                        <h4 class="font-bold text-base">⚖️ Konversi Bahan Pot (Gram → Kilogram)</h4>
+                        <p class="text-xs text-slate-500 dark:text-slate-400">Jika 1 pot membutuhkan tanah/pasir tertentu, berapa kg untuk beberapa pot?</p>
+                        <div class="grid grid-cols-2 gap-3">
+                            <div>
+                                <label class="text-xs font-semibold block mb-1">Berat per Pot (gram)</label>
+                                <input id="gramPerPotInput" type="number" value="750" min="50" step="50" class="w-full px-3 py-2 rounded-xl bg-white dark:bg-slate-900 border border-slate-300 dark:border-slate-700 text-sm font-semibold">
+                            </div>
+                            <div>
+                                <label class="text-xs font-semibold block mb-1">Jumlah Pot</label>
+                                <input id="potCountInput" type="number" value="4" min="1" max="50" class="w-full px-3 py-2 rounded-xl bg-white dark:bg-slate-900 border border-slate-300 dark:border-slate-700 text-sm font-semibold">
+                            </div>
+                        </div>
+                        <div id="weightResultBox" class="p-3 rounded-xl bg-emerald-100/80 dark:bg-emerald-950/50 text-emerald-900 dark:text-emerald-200 text-sm font-bold">
+                            Total: 3.000 gram ÷ 1.000 = 3 kg
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ========================================================= -->
+        <!-- TAB 4: KUIS LATIHAN LENGKAP (50 SOAL)                     -->
+        <!-- ========================================================= -->
+        <section id="tab-kuis" class="tab-panel hidden space-y-6">
+            <div class="bg-white dark:bg-slate-900 rounded-3xl p-5 sm:p-6 border border-slate-200 dark:border-slate-800 shadow-sm">
+                <div class="flex flex-col md:flex-row md:items-center justify-between gap-4">
+                    <div>
+                        <span class="text-xs font-bold uppercase tracking-wider text-indigo-600 dark:text-indigo-400">Simulasi Ujian Lengkap • 50 Nomor</span>
+                        <h2 class="font-display text-2xl font-bold">Kuis Bahasa Inggris Kelas VIII — Target ≥ 90%</h2>
+                        <p class="text-sm text-slate-500 dark:text-slate-400">Pilih paket latihan per unit atau kerjakan seluruh 50 soal lengkap dengan pembahasan otomatis.</p>
+                    </div>
+                    <div class="flex flex-wrap items-center gap-2">
+                        <select id="quizModeSelect" class="px-3.5 py-2 rounded-xl bg-slate-100 dark:bg-slate-800 border border-slate-200 dark:border-slate-700 text-sm font-semibold">
+                            <option value="ALL">Semua 50 Soal (Full Simulasi)</option>
+                            <option value="Unit 1">Unit 1: Independence Day (No. 1–17)</option>
+                            <option value="Unit 2">Unit 2: Kindness Begins With Me (No. 18–34)</option>
+                            <option value="Unit 3">Unit 3: Love Our World (No. 35–50)</option>
+                            <option value="QUICK15">Latihan Cepat (15 Soal Acak)</option>
+                        </select>
+                        <button id="startQuizBtn" type="button" class="px-4 py-2 rounded-xl bg-indigo-600 hover:bg-indigo-700 text-white text-sm font-bold shadow transition">
+                            Mulai / Reset Kuis
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Area Soal Aktif -->
+            <div id="quizActiveContainer" class="bg-white dark:bg-slate-900 rounded-3xl p-5 sm:p-7 border border-slate-200 dark:border-slate-800 shadow-sm space-y-6">
+                <div class="flex flex-wrap items-center justify-between gap-3 text-sm font-semibold">
+                    <span id="quizProgressLabel" class="text-slate-600 dark:text-slate-300">Soal 1 dari 50</span>
+                    <div class="flex items-center gap-2">
+                        <span id="quizTopicTag" class="px-3 py-1 rounded-full bg-indigo-100 dark:bg-indigo-900/40 text-indigo-700 dark:text-indigo-300 text-xs font-bold">Unit 1</span>
+                        <span id="quizScoreLive" class="px-3 py-1 rounded-full bg-emerald-100 dark:bg-emerald-900/40 text-emerald-700 dark:text-emerald-300 text-xs font-bold">Benar: 0/50 (0%)</span>
+                    </div>
+                </div>
+
+                <!-- Progress Bar -->
+                <div class="w-full h-2 bg-slate-100 dark:bg-slate-800 rounded-full overflow-hidden">
+                    <div id="quizProgressBar" class="h-full bg-indigo-600 transition-all duration-300" style="width: 2%"></div>
+                </div>
+
+                <!-- Stimulus / Teks / Tabel -->
+                <div id="quizStimulusBox" class="p-4 sm:p-5 rounded-2xl bg-slate-50 dark:bg-slate-800/80 border-l-4 border-indigo-500 text-sm leading-relaxed text-slate-800 dark:text-slate-100 space-y-2">
+                    <!-- Diisi via JS -->
+                </div>
+
+                <!-- Pertanyaan -->
+                <h3 id="quizQuestionText" class="font-display text-lg sm:text-xl font-bold leading-snug">
+                    <!-- Diisi via JS -->
+                </h3>
+
+                <!-- Pilihan Jawaban -->
+                <div id="quizOptionsList" class="space-y-3">
+                    <!-- Opsi A/B/C/D -->
+                </div>
+
+                <!-- Pembahasan Langsung -->
+                <div id="quizExplanationBox" class="hidden p-4 sm:p-5 rounded-2xl border text-sm leading-relaxed space-y-1.5">
+                    <!-- Diisi via JS -->
+                </div>
+
+                <!-- Navigasi Soal -->
+                <div class="flex items-center justify-between pt-3 border-t border-slate-100 dark:border-slate-800">
+                    <button id="prevQuestionBtn" type="button" class="px-4 py-2 rounded-xl bg-slate-100 dark:bg-slate-800 hover:bg-slate-200 dark:hover:bg-slate-700 text-sm font-semibold disabled:opacity-40 transition">
+                        ← Sebelumnya
+                    </button>
+                    <button id="nextQuestionBtn" type="button" class="px-5 py-2.5 rounded-xl bg-indigo-600 hover:bg-indigo-700 text-white text-sm font-bold transition">
+                        Soal Berikutnya →
+                    </button>
+                </div>
+            </div>
+
+            <!-- Ringkasan Hasil Kuis -->
+            <div id="quizResultSummary" class="hidden bg-white dark:bg-slate-900 rounded-3xl p-6 sm:p-8 border border-slate-200 dark:border-slate-800 shadow-sm text-center space-y-5">
+                <div id="resultEmoji" class="text-5xl">🏆</div>
+                <h3 id="resultTitle" class="font-display text-2xl sm:text-3xl font-extrabold">Hasil Latihan Bahasa Inggris</h3>
+                <p id="resultScoreText" class="text-lg font-semibold text-slate-600 dark:text-slate-300"></p>
+                <div id="resultMessageBox" class="max-w-2xl mx-auto p-4 rounded-2xl text-sm leading-relaxed"></div>
+                <div class="flex flex-wrap justify-center gap-3 pt-2">
+                    <button id="retryQuizBtn" type="button" class="px-5 py-2.5 rounded-xl bg-indigo-600 hover:bg-indigo-700 text-white font-bold text-sm transition">
+                        Ulangi Kuis
+                    </button>
+                    <button onclick="switchTab('materi')" type="button" class="px-5 py-2.5 rounded-xl bg-slate-100 dark:bg-slate-800 hover:bg-slate-200 dark:hover:bg-slate-700 font-bold text-sm transition">
+                        Baca Ulang Materi
+                    </button>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="border-t border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 mt-12">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-5 flex flex-col sm:flex-row items-center justify-between gap-2 text-xs text-slate-500 dark:text-slate-400">
+            <span>EngLab Grade 8 • Bahasa Inggris Semester Ganjil 2026/2027</span>
+            <span>Pure HTML, CSS &amp; JS • Progres Tersimpan Otomatis</span>
+        </div>
+    </footer>
+
+    <!-- ========================================================= -->
+    <!-- DATA MATERI BERGAMBAR & BANK SOAL 50 NOMOR               -->
+    <!-- ========================================================= -->
+    <script>
+        // Ilustrasi SVG edukatif untuk 15 topik pembelajaran
+        function getTopicSVG(id) {
+            const icons = {
+                1: `<svg viewBox="0 0 280 105" class="w-full h-28 rounded-xl bg-gradient-to-r from-rose-50 to-amber-50 dark:from-rose-950/40 dark:to-amber-950/40 p-2">
+                        <rect x="24" y="16" width="104" height="74" rx="10" fill="#ffffff" stroke="#e11d48" stroke-width="2.5"/>
+                        <rect x="24" y="16" width="104" height="22" rx="8" fill="#e11d48"/>
+                        <text x="76" y="31" text-anchor="middle" font-size="9" font-weight="bold" fill="#ffffff">ANNOUNCEMENT</text>
+                        <text x="76" y="54" text-anchor="middle" font-size="8.5" font-weight="bold" fill="#be123c">17 August Contest</text>
+                        <text x="76" y="70" text-anchor="middle" font-size="8" fill="#475569">Place • Time • Fee</text>
+                        <rect x="150" y="22" width="108" height="62" rx="10" fill="#fef3c7" stroke="#d97706" stroke-width="2"/>
+                        <text x="204" y="46" text-anchor="middle" font-size="9.5" font-weight="bold" fill="#92400e">Cek 3 Hal Penting:</text>
+                        <text x="204" y="63" text-anchor="middle" font-size="8.5" fill="#b45309">Where? How long? Cost?</text>
+                    </svg>`,
+                2: `<svg viewBox="0 0 280 105" class="w-full h-28 rounded-xl bg-gradient-to-r from-sky-50 to-indigo-50 dark:from-sky-950/40 dark:to-indigo-950/40 p-2">
+                        <circle cx="52" cy="52" r="26" fill="#0284c7" fill-opacity="0.2" stroke="#0284c7" stroke-width="2.5"/>
+                        <text x="52" y="56" text-anchor="middle" font-size="10" font-weight="bold" fill="#0369a1">PAST</text>
+                        <path d="M86,52 L114,52" stroke="#4f46e5" stroke-width="3"/>
+                        <rect x="122" y="20" width="136" height="64" rx="12" fill="#ffffff" stroke="#6366f1" stroke-width="2"/>
+                        <text x="190" y="42" text-anchor="middle" font-size="9.5" font-weight="bold" fill="#3730a3">Recount Text (Cerita)</text>
+                        <text x="190" y="57" text-anchor="middle" font-size="8.5" fill="#4338ca">Orientation → Events → Reorientation</text>
+                        <text x="190" y="72" text-anchor="middle" font-size="8" font-weight="bold" fill="#059669">Moral Value &amp; Context Clue</text>
+                    </svg>`,
+                3: `<svg viewBox="0 0 280 105" class="w-full h-28 rounded-xl bg-gradient-to-r from-emerald-50 to-teal-50 dark:from-emerald-950/40 dark:to-teal-950/40 p-2">
+                        <rect x="24" y="20" width="118" height="66" rx="8" fill="#ffffff" stroke="#0d9488" stroke-width="2"/>
+                        <line x1="24" y1="40" x2="142" y2="40" stroke="#0d9488" stroke-width="2"/>
+                        <line x1="65" y1="20" x2="65" y2="86" stroke="#cbd5e1" stroke-width="1.5"/>
+                        <line x1="103" y1="20" x2="103" y2="86" stroke="#cbd5e1" stroke-width="1.5"/>
+                        <text x="44" y="33" text-anchor="middle" font-size="8" font-weight="bold" fill="#0f766e">Class</text>
+                        <text x="84" y="33" text-anchor="middle" font-size="8" font-weight="bold" fill="#0f766e">Game 1</text>
+                        <text x="122" y="33" text-anchor="middle" font-size="8" font-weight="bold" fill="#0f766e">Total</text>
+                        <text x="84" y="62" text-anchor="middle" font-size="9" fill="#334155">8A • 8B • 8C</text>
+                        <rect x="158" y="24" width="100" height="58" rx="10" fill="#ccfbf1" stroke="#0f766e" stroke-width="2"/>
+                        <text x="208" y="48" text-anchor="middle" font-size="9" font-weight="bold" fill="#115e59">Hitung Teliti:</text>
+                        <text x="208" y="64" text-anchor="middle" font-size="8.5" fill="#0f766e">Tertinggi − Terendah</text>
+                    </svg>`,
+                4: `<svg viewBox="0 0 280 105" class="w-full h-28 rounded-xl bg-gradient-to-r from-amber-50 to-rose-50 dark:from-amber-950/40 dark:to-rose-950/40 p-2">
+                        <rect x="20" y="22" width="112" height="60" rx="12" fill="#fef3c7" stroke="#d97706" stroke-width="2"/>
+                        <text x="76" y="47" text-anchor="middle" font-size="9.5" font-weight="bold" fill="#92400e">Congratulations!</text>
+                        <text x="76" y="64" text-anchor="middle" font-size="8.5" fill="#b45309">"You deserve it!"</text>
+                        <rect x="148" y="22" width="112" height="60" rx="12" fill="#ffe4e6" stroke="#e11d48" stroke-width="2"/>
+                        <text x="204" y="47" text-anchor="middle" font-size="9.5" font-weight="bold" fill="#9f1239">Invitation</text>
+                        <text x="204" y="64" text-anchor="middle" font-size="8.5" fill="#be123c">"Sure, I'd love to!"</text>
+                    </svg>`,
+                5: `<svg viewBox="0 0 280 105" class="w-full h-28 rounded-xl bg-gradient-to-r from-purple-50 to-indigo-50 dark:from-purple-950/40 dark:to-indigo-950/40 p-2">
+                        <rect x="26" y="24" width="228" height="58" rx="12" fill="#ffffff" stroke="#7c3aed" stroke-width="2.5"/>
+                        <text x="140" y="48" text-anchor="middle" font-size="11" font-weight="bold" fill="#5b21b6">Subject + Verb 2 (Past)</text>
+                        <text x="140" y="66" text-anchor="middle" font-size="9" fill="#6d28d9">go → went • win → won • join → joined</text>
+                    </svg>`,
+                6: `<svg viewBox="0 0 280 105" class="w-full h-28 rounded-xl bg-gradient-to-r from-red-50 to-slate-100 dark:from-red-950/40 dark:to-slate-800 p-2">
+                        <rect x="34" y="20" width="10" height="68" fill="#475569"/>
+                        <rect x="44" y="22" width="38" height="12" fill="#dc2626"/>
+                        <rect x="44" y="34" width="38" height="12" fill="#ffffff" stroke="#cbd5e1" stroke-width="1"/>
+                        <rect x="104" y="24" width="148" height="58" rx="12" fill="#ffffff" stroke="#dc2626" stroke-width="2"/>
+                        <text x="178" y="48" text-anchor="middle" font-size="9.5" font-weight="bold" fill="#991b1b">Urutan Flag Ceremony</text>
+                        <text x="178" y="64" text-anchor="middle" font-size="8.5" fill="#475569">First → Next → Then → Finally</text>
+                    </svg>`,
+                7: `<svg viewBox="0 0 280 105" class="w-full h-28 rounded-xl bg-gradient-to-r from-orange-50 to-amber-50 dark:from-orange-950/40 dark:to-amber-950/40 p-2">
+                        <rect x="26" y="26" width="84" height="54" rx="12" fill="#f97316" fill-opacity="0.2" stroke="#ea580c" stroke-width="2.5"/>
+                        <text x="68" y="51" text-anchor="middle" font-size="10" font-weight="bold" fill="#9a3412">Lunch Box</text>
+                        <text x="68" y="66" text-anchor="middle" font-size="8.5" fill="#c2410c">Sharing Food</text>
+                        <path d="M118,53 L144,53" stroke="#d97706" stroke-width="3"/>
+                        <rect x="150" y="22" width="106" height="62" rx="12" fill="#ffffff" stroke="#d97706" stroke-width="2"/>
+                        <text x="203" y="45" text-anchor="middle" font-size="9.5" font-weight="bold" fill="#92400e">Analisis Cerita:</text>
+                        <text x="203" y="60" text-anchor="middle" font-size="8.5" fill="#78350f">Reason • Feeling • Character</text>
+                        <text x="203" y="73" text-anchor="middle" font-size="8" font-weight="bold" fill="#059669">Caring &amp; Generous</text>
+                    </svg>`,
+                8: `<svg viewBox="0 0 280 105" class="w-full h-28 rounded-xl bg-gradient-to-r from-teal-50 to-emerald-50 dark:from-teal-950/40 dark:to-emerald-950/40 p-2">
+                        <rect x="24" y="24" width="102" height="58" rx="10" fill="#ffffff" stroke="#059669" stroke-width="2"/>
+                        <text x="75" y="48" text-anchor="middle" font-size="9.5" font-weight="bold" fill="#065f46">Harga × Jumlah</text>
+                        <text x="75" y="64" text-anchor="middle" font-size="8.5" fill="#047857">Total Pengeluaran</text>
+                        <rect x="142" y="24" width="114" height="58" rx="10" fill="#d1fae5" stroke="#059669" stroke-width="2"/>
+                        <text x="199" y="48" text-anchor="middle" font-size="9" font-weight="bold" fill="#065f46">Persen &amp; Pecahan</text>
+                        <text x="199" y="64" text-anchor="middle" font-size="8.5" fill="#047857">(Bagian ÷ Total) × 100%</text>
+                    </svg>`,
+                9: `<svg viewBox="0 0 280 105" class="w-full h-28 rounded-xl bg-gradient-to-r from-blue-50 to-cyan-50 dark:from-blue-950/40 dark:to-cyan-950/40 p-2">
+                        <rect x="18" y="22" width="76" height="60" rx="10" fill="#ffffff" stroke="#2563eb" stroke-width="2"/>
+                        <text x="56" y="48" text-anchor="middle" font-size="9" font-weight="bold" fill="#1e40af">Thank You</text>
+                        <text x="56" y="63" text-anchor="middle" font-size="8" fill="#3b82f6">You're welcome</text>
+                        <rect x="102" y="22" width="76" height="60" rx="10" fill="#ffffff" stroke="#0891b2" stroke-width="2"/>
+                        <text x="140" y="48" text-anchor="middle" font-size="9" font-weight="bold" fill="#155e75">Offer Help</text>
+                        <text x="140" y="63" text-anchor="middle" font-size="8" fill="#0e7490">May I help you?</text>
+                        <rect x="186" y="22" width="76" height="60" rx="10" fill="#ffffff" stroke="#4f46e5" stroke-width="2"/>
+                        <text x="224" y="48" text-anchor="middle" font-size="9" font-weight="bold" fill="#3730a3">Apologize</text>
+                        <text x="224" y="63" text-anchor="middle" font-size="8" fill="#4338ca">Never mind</text>
+                    </svg>`,
+                10: `<svg viewBox="0 0 280 105" class="w-full h-28 rounded-xl bg-gradient-to-r from-indigo-50 to-amber-50 dark:from-indigo-950/40 dark:to-amber-950/40 p-2">
+                        <rect x="20" y="22" width="114" height="60" rx="10" fill="#ffffff" stroke="#4f46e5" stroke-width="2"/>
+                        <text x="77" y="46" text-anchor="middle" font-size="9" font-weight="bold" fill="#3730a3">Present Continuous</text>
+                        <text x="77" y="62" text-anchor="middle" font-size="8.5" fill="#4338ca">am/is/are + V-ing</text>
+                        <rect x="146" y="22" width="114" height="60" rx="10" fill="#fef3c7" stroke="#d97706" stroke-width="2"/>
+                        <text x="203" y="46" text-anchor="middle" font-size="9" font-weight="bold" fill="#92400e">Should / Shouldn't</text>
+                        <text x="203" y="62" text-anchor="middle" font-size="8.5" fill="#b45309">+ Verb 1 Dasar</text>
+                    </svg>`,
+                11: `<svg viewBox="0 0 280 105" class="w-full h-28 rounded-xl bg-gradient-to-r from-rose-50 to-orange-50 dark:from-rose-950/40 dark:to-orange-950/40 p-2">
+                        <polygon points="56,18 82,18 98,34 98,60 82,76 56,76 40,60 40,34" fill="#dc2626"/>
+                        <text x="69" y="51" text-anchor="middle" font-size="10" font-weight="bold" fill="#ffffff">STOP</text>
+                        <text x="69" y="94" text-anchor="middle" font-size="8.5" font-weight="bold" fill="#991b1b">BULLYING</text>
+                        <rect x="118" y="22" width="140" height="62" rx="12" fill="#ffffff" stroke="#e11d48" stroke-width="2"/>
+                        <text x="188" y="44" text-anchor="middle" font-size="9.5" font-weight="bold" fill="#9f1239">Poster Campaign</text>
+                        <text x="188" y="60" text-anchor="middle" font-size="8.5" fill="#be123c">Larangan: Don't / Never + V1</text>
+                        <text x="188" y="74" text-anchor="middle" font-size="8" fill="#475569">Sikap Positif: Be kind &amp; report</text>
+                    </svg>`,
+                12: `<svg viewBox="0 0 280 105" class="w-full h-28 rounded-xl bg-gradient-to-r from-emerald-50 to-cyan-50 dark:from-emerald-950/40 dark:to-cyan-950/40 p-2">
+                        <rect x="24" y="22" width="104" height="60" rx="10" fill="#ffffff" stroke="#059669" stroke-width="2"/>
+                        <text x="76" y="47" text-anchor="middle" font-size="9.5" font-weight="bold" fill="#065f46">Plastic Waste</text>
+                        <text x="76" y="63" text-anchor="middle" font-size="8.5" fill="#047857">Hundreds of years</text>
+                        <rect x="144" y="22" width="112" height="60" rx="10" fill="#cffafe" stroke="#0891b2" stroke-width="2"/>
+                        <text x="200" y="47" text-anchor="middle" font-size="9" font-weight="bold" fill="#155e75">School Action:</text>
+                        <text x="200" y="63" text-anchor="middle" font-size="8.5" fill="#0e7490">Tumbler &amp; 3R Program</text>
+                    </svg>`,
+                13: `<svg viewBox="0 0 280 105" class="w-full h-28 rounded-xl bg-gradient-to-r from-teal-50 to-blue-50 dark:from-teal-950/40 dark:to-blue-950/40 p-2">
+                        <rect x="24" y="20" width="232" height="66" rx="12" fill="#ffffff" stroke="#0d9488" stroke-width="2.5"/>
+                        <text x="140" y="43" text-anchor="middle" font-size="10" font-weight="bold" fill="#0f766e">Waste Bank Table Formula</text>
+                        <text x="140" y="60" text-anchor="middle" font-size="8.5" fill="#334155">Rata-rata = Total ÷ Banyak Minggu</text>
+                        <text x="140" y="75" text-anchor="middle" font-size="8.5" font-weight="bold" fill="#059669">% Kenaikan = [(Akhir − Awal) ÷ Awal] × 100%</text>
+                    </svg>`,
+                14: `<svg viewBox="0 0 280 105" class="w-full h-28 rounded-xl bg-gradient-to-r from-lime-50 to-emerald-50 dark:from-lime-950/40 dark:to-emerald-950/40 p-2">
+                        <polygon points="48,46 84,46 78,84 54,84" fill="#10b981" fill-opacity="0.3" stroke="#059669" stroke-width="2.5"/>
+                        <path d="M66,46 L66,28 M66,34 L56,26 M66,32 L76,24" stroke="#15803d" stroke-width="2.5" stroke-linecap="round"/>
+                        <rect x="108" y="22" width="148" height="62" rx="12" fill="#ffffff" stroke="#16a34a" stroke-width="2"/>
+                        <text x="182" y="44" text-anchor="middle" font-size="9.5" font-weight="bold" fill="#166534">Procedure: Plant Pot</text>
+                        <text x="182" y="60" text-anchor="middle" font-size="8.5" fill="#15803d">Lubang drainase → air tidak tergenang</text>
+                        <text x="182" y="74" text-anchor="middle" font-size="8" font-weight="bold" fill="#047857">1.000 gram = 1 kg</text>
+                    </svg>`,
+                15: `<svg viewBox="0 0 280 105" class="w-full h-28 rounded-xl bg-gradient-to-r from-emerald-50 to-sky-50 dark:from-emerald-950/40 dark:to-sky-950/40 p-2">
+                        <rect x="26" y="22" width="228" height="62" rx="12" fill="#ffffff" stroke="#0284c7" stroke-width="2.5"/>
+                        <text x="140" y="45" text-anchor="middle" font-size="10" font-weight="bold" fill="#0369a1">Campaign Speech Closing</text>
+                        <text x="140" y="63" text-anchor="middle" font-size="8.5" fill="#0f172a">"Let's save our earth starting today!"</text>
+                        <text x="140" y="76" text-anchor="middle" font-size="8" fill="#059669">(Ajakan persuasif + harapan positif)</text>
+                    </svg>`
+            };
+            return icons[id] || icons[1];
+        }
+
+        // Data 15 Kartu Materi Ringkas & Tips Cepat (Mencakup seluruh 50 indikator kisi-kisi)
+        const studyModules = [
+            {
+                no: 1,
+                unit: "Unit 1",
+                title: "Announcement Text (Pengumuman Lomba HUT RI)",
+                summary: "Teks pengumuman bertujuan memberi informasi resmi tentang suatu kegiatan (judul acara, tanggal, tempat, jadwal, dan biaya pendaftaran). Untuk mencari gagasan utama, baca judul dan kalimat pembuka; untuk informasi rinci, cari kata kunci seperti place/venue, time, atau registration fee.",
+                tip: "Hitung durasi dengan mengubah jam ke menit (1 jam = 60 menit), dan kalikan biaya satuan dengan jumlah peserta.",
+                quizJump: 0
+            },
+            {
+                no: 2,
+                unit: "Unit 1",
+                title: "Recount Text: My Independence Day & Moral Value",
+                summary: "Recount text menceritakan pengalaman pribadi di masa lampau secara berurutan (Orientation → Events → Reorientation). Pertanyaan sering menanyakan kegiatan tokoh pada jam tertentu, makna kata berdasarkan konteks kalimat, dan pesan moral seperti sportivitas serta kerja sama tim.",
+                tip: "Untuk perbandingan senilai (rasio), bagi jumlah hasil dengan waktu awal lalu kalikan dengan waktu baru.",
+                quizJump: 5
+            },
+            {
+                no: 3,
+                unit: "Unit 1",
+                title: "Membaca Tabel Perolehan Poin Lomba Kelas",
+                summary: "Tabel hasil lomba memuat poin tiap kelas pada beberapa cabang permainan. Jumlahkan seluruh angka ke samping untuk mencari total poin satu kelas, atau jumlahkan ke bawah untuk total satu kolom lomba.",
+                tip: "Selisih poin = Total poin tertinggi dikurangi total poin terendah.",
+                quizJump: 10
+            },
+            {
+                no: 4,
+                unit: "Unit 1",
+                title: "Expressing Congratulations & Invitation",
+                summary: "Ungkapan selamat digunakan saat teman meraih prestasi, seperti 'Congratulations on winning the race!' atau 'You deserve it!'. Ungkapan mengajak memakai 'Would you like to...?' atau 'Let's...', dan respons menerima yang santun adalah 'Sure, I'd love to!' atau 'That sounds great!'.",
+                tip: "Perhatikan konteks soal: apakah diminta menerima (accepting) atau menolak ajakan.",
+                quizJump: 13
+            },
+            {
+                no: 5,
+                unit: "Unit 1",
+                title: "Simple Past Tense (Kegiatan Lampau)",
+                summary: "Simple Past Tense digunakan untuk kejadian yang sudah selesai di masa lalu (ditandai kata yesterday, last year, on August 17th). Kalimat positif wajib memakai Verb 2 baik regular (-ed) maupun irregular (went, won, ran, took).",
+                tip: "Jika sudah ada 'did / didn't', kata kerja kembali ke Verb 1 dasar.",
+                quizJump: 15
+            },
+            {
+                no: 6,
+                unit: "Unit 1",
+                title: "Urutan Paragraf Upacara Bendera (Sequence)",
+                summary: "Menyusun kalimat acak tentang kegiatan upacara bendera (flag ceremony) dilakukan dengan melihat urutan kronologis waktu dan kata penghubung urutan: First (pertama), Next/Then (selanjutnya), After that (setelah itu), dan Finally (akhirnya).",
+                tip: "Mulai dari barisan bersiap di lapangan, pengibaran bendera Merah Putih, amanat pembina, hingga bubar barisan.",
+                quizJump: 16
+            },
+            {
+                no: 7,
+                unit: "Unit 2",
+                title: "Narrative Text: The Lunch Box & Karakter Tokoh",
+                summary: "Narrative text adalah cerita fiksi bermuatan pesan moral. Pahami alasan tokoh bertindak (menggunakan kata hubung because/since), simpulkan perasaan tokoh dari ekspresi atau dialognya, dan tentukan wataknya (kind, caring, generous, helpful).",
+                tip: "Tindakan berbagi bekal kepada teman yang lupa membawa makan siang menunjukkan watak caring & generous.",
+                quizJump: 17
+            },
+            {
+                no: 8,
+                unit: "Unit 2",
+                title: "Numerasi Belanja & Tabel Laporan Kindness Week",
+                summary: "Dalam cerita atau tabel laporan kegiatan kebaikan, hitung total pengeluaran dengan mengalikan harga satuan dan jumlah barang. Untuk tabel frekuensi, hitung total seluruh siswa terlebih dahulu sebelum mencari persentase atau pecahan sederhana.",
+                tip: "Persentase = (Jumlah kategori ÷ Total keseluruhan) × 100%. Sederhanakan pecahan dengan membagi FPB-nya.",
+                quizJump: 21
+            },
+            {
+                no: 9,
+                unit: "Unit 2",
+                title: "Gratitude, Offering Help & Apologizing",
+                summary: "Respons terima kasih (Thank you): 'You're welcome / My pleasure'. Menawarkan bantuan sopan: 'May I help you? / Would you like me to carry that?'. Respons memaafkan saat teman meminta maaf (I'm sorry): 'That's okay / Never mind / Don't worry about it'.",
+                tip: "Sesuaikan tingkat kesantunan ungkapan dengan lawan bicara (guru vs teman sebaya).",
+                quizJump: 26
+            },
+            {
+                no: 10,
+                unit: "Unit 2",
+                title: "Present Continuous Tense & Modal Should/Shouldn't",
+                summary: "Present Continuous menyatakan aksi yang sedang berlangsung saat ini (Subject + am/is/are + Verb-ing). Modal 'should' menyatakan anjuran perilaku baik, sedangkan 'shouldn't' menyatakan larangan perilaku buruk, keduanya diikuti Verb 1.",
+                tip: "Cek subjeknya: I → am, He/She/It → is, You/We/They → are.",
+                quizJump: 29
+            },
+            {
+                no: 11,
+                unit: "Unit 2",
+                title: "Poster Stop Bullying & Kalimat Larangan",
+                summary: "Poster kampanye anti-perundungan bertujuan mengajak pembaca menghentikan bullying dan menciptakan lingkungan sekolah yang aman. Kalimat larangan (prohibition) diawali kata 'Don't + Verb 1' atau 'Never + Verb 1' (contoh: Don't mock others!).",
+                tip: "Sikap yang sesuai poster: menolong korban, tidak ikut mengejek, dan melapor kepada guru.",
+                quizJump: 31
+            },
+            {
+                no: 12,
+                unit: "Unit 3",
+                title: "Report Text: Plastic Waste & Upaya Sekolah",
+                summary: "Teks laporan tentang sampah plastik menjelaskan dampak buruk plastik yang membutuhkan ratusan tahun (hundreds of years) untuk terurai sehingga mencemari tanah dan laut. Upaya sekolah meliputi program membawa botol minum sendiri (tumbler), mengurangi plastik sekali pakai, dan bank sampah.",
+                tip: "Cari kata kunci 'cause / lead to / result in' untuk soal sebab-akibat.",
+                quizJump: 34
+            },
+            {
+                no: 13,
+                unit: "Unit 3",
+                title: "Numerasi Tabel Waste Bank (Bank Sampah)",
+                summary: "Dari tabel pengumpulan botol plastik per minggu, siswa diminta mencari minggu tertinggi, total botol, rata-rata per minggu, nilai uang penjualan botol, serta persentase kenaikan dari minggu pertama ke minggu keempat.",
+                tip: "Rata-rata = Jumlah seluruh data ÷ Jumlah minggu. % Kenaikan = [(Minggu 4 − Minggu 1) ÷ Minggu 1] × 100%.",
+                quizJump: 39
+            },
+            {
+                no: 14,
+                unit: "Unit 3",
+                title: "Procedure Text: Membuat Pot Tanaman & Konversi Satuan",
+                summary: "Procedure text bertujuan menjelaskan langkah-langkah membuat sesuatu (How to make...). Perhatikan urutan langkah (after/before) dan alasan teknis tiap langkah—misalnya melubangi dasar pot agar air berlebih dapat mengalir keluar sehingga akar tidak membusuk.",
+                tip: "Konversi berat: 1 kilogram (kg) = 1.000 gram (g). Bagi jumlah gram dengan 1.000 untuk mendapat kg.",
+                quizJump: 44
+            },
+            {
+                no: 15,
+                unit: "Unit 3",
+                title: "Environmental Suggestion & Campaign Speech",
+                summary: "Kalimat saran menjaga lingkungan menggunakan 'We should...' (misal: We should sort organic and inorganic waste). Pada bagian penutup pidato kampanye (closing speech), pilih kalimat ajakan yang kuat, logis, dan menggugah pendengar untuk bertindak bersama.",
+                tip: "Kalimat penutup pidato umumnya memuat ajakan 'Let's...' dan ucapan terima kasih.",
+                quizJump: 48
+            }
+        ];
+
+        // Bank Soal Lengkap 50 Nomor sesuai seluruh indikator kisi-kisi Bahasa Inggris Kelas VIII
+        const quizQuestions = [
+            // --- UNIT 1: CELEBRATING INDEPENDENCE DAY (1 - 17) ---
+            {
+                id: 1, unit: "Unit 1", topic: "Announcement – Main Idea",
+                stimulus: "<strong>ANNOUNCEMENT</strong><br>To celebrate the 81st Indonesian Independence Day, OSIS SMP Merdeka will hold exciting traditional competitions on Monday, August 17th, 2026, at the school yard. All students from Grades VII, VIII, and IX are invited to join sack race, tug of war, and cracker eating contest.",
+                question: "What is the main topic of the announcement?",
+                options: [
+                    "The schedule of final semester examinations.",
+                    "Indonesian Independence Day competitions at SMP Merdeka.",
+                    "A camping trip for Grade VIII students.",
+                    "The rules of wearing school uniforms."
+                ],
+                answer: 1,
+                explanation: "Teks secara jelas mengumumkan perlombaan tradisional dalam rangka merayakan HUT Kemerdekaan RI ke-81 di SMP Merdeka."
+            },
+            {
+                id: 2, unit: "Unit 1", topic: "Announcement – Detailed Information",
+                stimulus: "<strong>ANNOUNCEMENT</strong><br>All Independence Day games will take place at the <strong>school yard</strong>, except the Independence Speech Contest which will be held in the <strong>school hall</strong>.",
+                question: "Where will the Independence Speech Contest be held?",
+                options: [
+                    "In the school library",
+                    "At the school yard",
+                    "In the school hall",
+                    "In the teachers' room"
+                ],
+                answer: 2,
+                explanation: "Pada kalimat tertulis 'except the Independence Speech Contest which will be held in the school hall'."
+            },
+            {
+                id: 3, unit: "Unit 1", topic: "Announcement – Duration (Numerasi)",
+                stimulus: "<strong>EVENT SCHEDULE</strong><br>• Opening Ceremony: 07.30 – 08.00<br>• Traditional Games Session: 08.00 – 11.30<br>• Prize Announcement: 11.30 – 12.00",
+                question: "How long does the Traditional Games Session last?",
+                options: [
+                    "2 hours 30 minutes",
+                    "3 hours",
+                    "3 hours 30 minutes",
+                    "4 hours"
+                ],
+                answer: 2,
+                explanation: "Dari pukul 08.00 hingga 11.30 adalah 3 jam 30 menit (11.30 − 08.00 = 3 jam 30 menit)."
+            },
+            {
+                id: 4, unit: "Unit 1", topic: "Announcement – Registration Fee (Numerasi)",
+                stimulus: "<strong>REGISTRATION INFO</strong><br>Each class must send 1 team (5 students) for the Tug of War contest. The registration fee is <strong>Rp15,000 per student</strong>.",
+                question: "If Class 8B registers 1 full team (5 students), how much is the total registration fee?",
+                options: [
+                    "Rp45,000",
+                    "Rp60,000",
+                    "Rp75,000",
+                    "Rp90,000"
+                ],
+                answer: 2,
+                explanation: "Total biaya = 5 siswa × Rp15.000 = Rp75.000."
+            },
+            {
+                id: 5, unit: "Unit 1", topic: "Announcement – Duration in Minutes (Numerasi)",
+                stimulus: "<strong>GAME TIMETABLE</strong><br>• Sack Race: 08.15 – 09.30<br>• Marble in Spoon: 09.30 – 10.15",
+                question: "How many minutes does the Sack Race last?",
+                options: [
+                    "60 minutes",
+                    "75 minutes",
+                    "85 minutes",
+                    "90 minutes"
+                ],
+                answer: 1,
+                explanation: "Dari 08.15 ke 09.30 adalah 1 jam 15 menit = 60 + 15 = 75 minutes."
+            },
+            {
+                id: 6, unit: "Unit 1", topic: "Recount Text – Specific Activity",
+                stimulus: "Last August 17th, Rafi woke up at 5:30 a.m. At 7:00 a.m., he joined the flag ceremony at school. After that, at 9:00 a.m., he participated in the sack race with his classmates.",
+                question: "What did Rafi do at 9:00 a.m.?",
+                options: [
+                    "He woke up and took a bath.",
+                    "He joined the flag ceremony.",
+                    "He participated in the sack race.",
+                    "He went home from school."
+                ],
+                answer: 2,
+                explanation: "Dalam teks disebutkan 'at 9:00 a.m., he participated in the sack race with his classmates'."
+            },
+            {
+                id: 7, unit: "Unit 1", topic: "Recount Text – Vocabulary in Context",
+                stimulus: "The crowd cheered loudly when Dika reached the finish line first. Everyone was <strong>thrilled</strong> by the exciting match.",
+                question: "The word 'thrilled' in the sentence is closest in meaning to...",
+                options: [
+                    "very bored",
+                    "very excited and happy",
+                    "extremely angry",
+                    "sleepy and tired"
+                ],
+                answer: 1,
+                explanation: "'Thrilled' dalam konteks pertandingan yang seru berarti sangat gembira dan antusias (very excited and happy)."
+            },
+            {
+                id: 8, unit: "Unit 1", topic: "Recount Text – True Statement",
+                stimulus: "In the tug of war final, Class 8A pulled the rope together in one rhythm. Although Class 8C was stronger individually, Class 8A won because of their great teamwork.",
+                question: "Which statement is TRUE according to the text?",
+                options: [
+                    "Class 8C won the tug of war final.",
+                    "Class 8A won because they worked together in good rhythm.",
+                    "Class 8A lost the match because they were weak.",
+                    "Neither class joined the tug of war final."
+                ],
+                answer: 1,
+                explanation: "Teks menyatakan Class 8A menang karena kerja sama tim yang kompak (great teamwork)."
+            },
+            {
+                id: 9, unit: "Unit 1", topic: "Recount Text – Proportion/Ratio (Numerasi)",
+                stimulus: "During the flag decoration preparation, Nisa can fold <strong>12 paper flags in 15 minutes</strong> at a constant speed.",
+                question: "How many paper flags can Nisa fold in 45 minutes?",
+                options: [
+                    "24 flags",
+                    "30 flags",
+                    "36 flags",
+                    "48 flags"
+                ],
+                answer: 2,
+                explanation: "45 menit adalah 3 kali lipat dari 15 menit (45 ÷ 15 = 3). Jadi jumlah bendera = 12 × 3 = 36 flags."
+            },
+            {
+                id: 10, unit: "Unit 1", topic: "Recount Text – Moral Value",
+                stimulus: "When my friend fell down during the tandem race, we stopped running, helped him stand up, and finished the race together with smiles even though we came in third.",
+                question: "What moral value can we learn from the story?",
+                options: [
+                    "Winning is more important than helping friends.",
+                    "Friendship, empathy, and sportsmanship matter more than just winning.",
+                    "We should leave slow teammates behind.",
+                    "Running fast is the only goal in life."
+                ],
+                answer: 1,
+                explanation: "Cerita menekankan nilai empati, kebersamaan, dan sportivitas di atas sekadar mengejar juara pertama."
+            },
+            {
+                id: 11, unit: "Unit 1", topic: "Competition Table – Highest Total (Numerasi)",
+                stimulus: "<strong>CLASS COMPETITION POINTS</strong><br>• Class 8A: Sack Race = 30 | Tug of War = 40 | Speech = 25<br>• Class 8B: Sack Race = 35 | Tug of War = 30 | Speech = 40<br>• Class 8C: Sack Race = 25 | Tug of War = 35 | Speech = 30",
+                question: "Which class achieved the highest total points?",
+                options: [
+                    "Class 8A (95 points)",
+                    "Class 8B (105 points)",
+                    "Class 8C (90 points)",
+                    "Class 8A and 8B have equal points"
+                ],
+                answer: 1,
+                explanation: "Total 8A = 30+40+25 = 95; Total 8B = 35+30+40 = 105; Total 8C = 25+35+30 = 90. Tertinggi adalah Class 8B (105)."
+            },
+            {
+                id: 12, unit: "Unit 1", topic: "Competition Table – Column Sum (Numerasi)",
+                stimulus: "<strong>CLASS COMPETITION POINTS</strong><br>• Class 8A: Sack Race = 30 | Tug of War = 40 | Speech = 25<br>• Class 8B: Sack Race = 35 | Tug of War = 30 | Speech = 40<br>• Class 8C: Sack Race = 25 | Tug of War = 35 | Speech = 30",
+                question: "What is the total sum of points in the 'Tug of War' column?",
+                options: [
+                    "90 points",
+                    "95 points",
+                    "105 points",
+                    "110 points"
+                ],
+                answer: 2,
+                explanation: "Jumlah kolom Tug of War = 40 + 30 + 35 = 105 points."
+            },
+            {
+                id: 13, unit: "Unit 1", topic: "Competition Table – Difference (Numerasi)",
+                stimulus: "Based on the previous table: Class 8A = 95 points, Class 8B = 105 points, and Class 8C = 90 points.",
+                question: "What is the difference between the highest and the lowest total points?",
+                options: [
+                    "5 points",
+                    "10 points",
+                    "15 points",
+                    "20 points"
+                ],
+                answer: 2,
+                explanation: "Selisih tertinggi dan terendah = 105 − 90 = 15 points."
+            },
+            {
+                id: 14, unit: "Unit 1", topic: "Expressing Congratulations",
+                stimulus: "Tari has just won the first prize in the Independence Poetry Reading Contest.",
+                question: "What is the best expression to say to Tari?",
+                options: [
+                    "I'm sorry to hear that.",
+                    "Congratulations on your great achievement, Tari!",
+                    "Please forgive me for coming late.",
+                    "Can you lend me your poem book?"
+                ],
+                answer: 1,
+                explanation: "Ungkapan memberi selamat atas prestasi teman adalah 'Congratulations on your great achievement, Tari!'."
+            },
+            {
+                id: 15, unit: "Unit 1", topic: "Invitation & Accepting Response",
+                stimulus: "Bima: 'Hey, Reno! Would you like to join our class team for the sack race tomorrow?'<br>Reno: '... I love traditional games!'",
+                question: "Which response is most appropriate to accept Bima's invitation?",
+                options: [
+                    "I'm afraid I can't.",
+                    "Sure, I'd love to!",
+                    "No, thank you.",
+                    "I don't think so."
+                ],
+                answer: 1,
+                explanation: "'Sure, I'd love to!' adalah respons menerima ajakan dengan antusias dan tepat."
+            },
+            {
+                id: 16, unit: "Unit 1", topic: "Simple Past Tense",
+                stimulus: "Yesterday, our class ... the first prize in the classroom decoration competition.",
+                question: "Choose the correct verb to complete the sentence:",
+                options: [
+                    "win",
+                    "wins",
+                    "won",
+                    "winning"
+                ],
+                answer: 2,
+                explanation: "Penanda waktu 'Yesterday' menggunakan Simple Past Tense (Verb 2 dari win adalah won)."
+            },
+            {
+                id: 17, unit: "Unit 1", topic: "Sequence – Flag Ceremony",
+                stimulus: "Arrange these jumbled sentences into a good paragraph:<br>(1) Finally, the ceremony ended and students returned to their classes.<br>(2) First, all students lined up neatly in the school yard.<br>(3) After that, the principal delivered an inspiring speech.<br>(4) Next, the flag raisers hoisted the Red and White flag.",
+                question: "The correct order of the sentences is...",
+                options: [
+                    "(2) – (4) – (3) – (1)",
+                    "(2) – (3) – (4) – (1)",
+                    "(4) – (2) – (1) – (3)",
+                    "(1) – (2) – (3) – (4)"
+                ],
+                answer: 0,
+                explanation: "Urutan logis berdasarkan penanda urutan: First (2) → Next (4) → After that (3) → Finally (1)."
+            },
+
+            // --- UNIT 2: KINDNESS BEGINS WITH ME (18 - 34) ---
+            {
+                id: 18, unit: "Unit 2", topic: "Narrative – Reason of Event",
+                stimulus: "<strong>The Lunch Box</strong><br>During break time, Edo sat quietly in the corner of the classroom. He looked sad because he had forgotten to bring his lunch box and had no pocket money left.",
+                question: "Why did Edo look sad during break time?",
+                options: [
+                    "Because he lost his English textbook.",
+                    "Because he forgot to bring his lunch box and had no money.",
+                    "Because his friends refused to play football.",
+                    "Because he got a bad score on the test."
+                ],
+                answer: 1,
+                explanation: "Teks menyebutkan 'because he had forgotten to bring his lunch box and had no pocket money left'."
+            },
+            {
+                id: 19, unit: "Unit 2", topic: "Narrative – Character's Feeling",
+                stimulus: "Seeing Edo's situation, Maya walked over and shared half of her homemade fried rice and fruit with him. Edo smiled brightly and thanked Maya warmly.",
+                question: "How did Edo feel after Maya shared her lunch with him?",
+                options: [
+                    "Disappointed and jealous",
+                    "Grateful and relieved",
+                    "Angry and embarrassed",
+                    "Worried and afraid"
+                ],
+                answer: 1,
+                explanation: "Senyum cerah dan ucapan terima kasih Edo menunjukkan bahwa ia merasa bersyukur dan lega (grateful and relieved)."
+            },
+            {
+                id: 20, unit: "Unit 2", topic: "Narrative – Character Trait",
+                stimulus: "Maya noticed her classmate had nothing to eat, so she willingly shared her own lunch without expecting anything in return.",
+                question: "Which word best describes Maya's character?",
+                options: [
+                    "Selfish",
+                    "Caring and generous",
+                    "Arrogant",
+                    "Careless"
+                ],
+                answer: 1,
+                explanation: "Tindakan Maya berbagi makanan dengan tulus menunjukkan sifat peduli dan dermawan (caring and generous)."
+            },
+            {
+                id: 21, unit: "Unit 2", topic: "Narrative – Vocabulary in Context",
+                stimulus: "A small act of kindness can <strong>brighten</strong> someone's gloomy day.",
+                question: "What does the word 'brighten' mean in this context?",
+                options: [
+                    "Make someone feel happier and more cheerful",
+                    "Make the room darker",
+                    "Cause someone to cry",
+                    "Break something into pieces"
+                ],
+                answer: 0,
+                explanation: "'Brighten someone's gloomy day' bermakna membuat hari seseorang yang murung menjadi lebih ceria dan bahagia."
+            },
+            {
+                id: 22, unit: "Unit 2", topic: "Narrative – Money Calculation (Numerasi)",
+                stimulus: "At the school canteen, Maya bought <strong>2 bottles of mineral water at Rp4,000 each</strong> and <strong>3 pieces of bread at Rp5,500 each</strong> for her friends.",
+                question: "How much money did Maya spend in total?",
+                options: [
+                    "Rp21,500",
+                    "Rp23,500",
+                    "Rp24,500",
+                    "Rp26,000"
+                ],
+                answer: 2,
+                explanation: "Air: 2 × Rp4.000 = Rp8.000. Roti: 3 × Rp5.500 = Rp16.500. Total = Rp8.000 + Rp16.500 = Rp24.500."
+            },
+            {
+                id: 23, unit: "Unit 2", topic: "Kindness Week Table – Highest Frequency (Numerasi)",
+                stimulus: "<strong>KINDNESS WEEK REPORT (100 STUDENTS)</strong><br>• Sharing Lunch: 30 students<br>• Helping Friends Study: 40 students<br>• Cleaning Classroom Together: 20 students<br>• Donating Books: 10 students",
+                question: "Which kindness activity had the highest number of participants?",
+                options: [
+                    "Sharing Lunch",
+                    "Helping Friends Study",
+                    "Cleaning Classroom Together",
+                    "Donating Books"
+                ],
+                answer: 1,
+                explanation: "Jumlah tertinggi adalah 'Helping Friends Study' dengan 40 siswa."
+            },
+            {
+                id: 24, unit: "Unit 2", topic: "Kindness Week Table – Percentage (Numerasi)",
+                stimulus: "Based on the table (Total = 100 students): Sharing Lunch = 30 students, Helping Friends Study = 40 students, Cleaning Classroom = 20 students, Donating Books = 10 students.",
+                question: "What percentage of students participated in 'Sharing Lunch'?",
+                options: [
+                    "20%",
+                    "25%",
+                    "30%",
+                    "40%"
+                ],
+                answer: 2,
+                explanation: "Persentase = (30 ÷ 100) × 100% = 30%."
+            },
+            {
+                id: 25, unit: "Unit 2", topic: "Kindness Week Table – Outside Category (Numerasi)",
+                stimulus: "Total students = 100. Students who joined 'Helping Friends Study' = 40 students.",
+                question: "How many students did activities OTHER than 'Helping Friends Study'?",
+                options: [
+                    "40 students",
+                    "50 students",
+                    "60 students",
+                    "70 students"
+                ],
+                answer: 2,
+                explanation: "Di luar kategori tersebut = 100 − 40 = 60 students (30 + 20 + 10 = 60)."
+            },
+            {
+                id: 26, unit: "Unit 2", topic: "Kindness Week Table – Simplest Fraction (Numerasi)",
+                stimulus: "Out of 100 students, <strong>20 students</strong> participated in 'Cleaning Classroom Together'.",
+                question: "What is the simplest fraction representing students who joined 'Cleaning Classroom Together'?",
+                options: [
+                    "1/4",
+                    "1/5",
+                    "2/5",
+                    "1/10"
+                ],
+                answer: 1,
+                explanation: "20/100 disederhanakan dengan membagi pembilang dan penyebut dengan 20 menjadi 1/5."
+            },
+            {
+                id: 27, unit: "Unit 2", topic: "Expressing Gratitude & Responding",
+                stimulus: "Lina: 'Thank you so much for helping me carry these heavy books, Andi.'<br>Andi: '... I'm glad I could help.'",
+                question: "Choose the most suitable response for Andi:",
+                options: [
+                    "I'm sorry about that.",
+                    "You're very welcome, Lina.",
+                    "Congratulations!",
+                    "Never mind, it's broken."
+                ],
+                answer: 1,
+                explanation: "'You're very welcome' adalah respons yang tepat dan santun atas ucapan terima kasih."
+            },
+            {
+                id: 28, unit: "Unit 2", topic: "Offering Help Politely",
+                stimulus: "You see your English teacher carrying a tall stack of notebooks into the classroom.",
+                question: "What is the most polite expression to offer help?",
+                options: [
+                    "Give me those books now!",
+                    "May I help you carry those notebooks, Ma'am?",
+                    "Why are you carrying so many books?",
+                    "You should put them on the floor."
+                ],
+                answer: 1,
+                explanation: "'May I help you carry those notebooks, Ma'am?' adalah tawaran bantuan yang sangat sopan kepada guru."
+            },
+            {
+                id: 29, unit: "Unit 2", topic: "Apologizing & Forgiving",
+                stimulus: "Raka: 'I'm really sorry for accidentally stepping on your shoe.'<br>Dina: '... It didn't hurt at all.'",
+                question: "Which forgiving response fits Dina's reply?",
+                options: [
+                    "That's alright, don't worry about it.",
+                    "You're welcome.",
+                    "Good luck!",
+                    "How dare you!"
+                ],
+                answer: 0,
+                explanation: "'That's alright, don't worry about it' adalah ungkapan memaafkan yang ramah."
+            },
+            {
+                id: 30, unit: "Unit 2", topic: "Present Continuous Tense",
+                stimulus: "Look! The students of Class 8A ... the school garden together right now.",
+                question: "Complete the sentence with the correct Present Continuous form:",
+                options: [
+                    "clean",
+                    "cleaned",
+                    "are cleaning",
+                    "is cleaning"
+                ],
+                answer: 2,
+                explanation: "Penanda 'Look!' dan 'right now' memakai Present Continuous. Subjek jamak 'The students' menggunakan 'are cleaning'."
+            },
+            {
+                id: 31, unit: "Unit 2", topic: "Modal Verbs (Should / Shouldn't)",
+                stimulus: "To create a peaceful classroom, we ... respect everyone and we ... mock our classmates.",
+                question: "Choose the correct pair of modal verbs:",
+                options: [
+                    "shouldn't – should",
+                    "should – shouldn't",
+                    "should – should",
+                    "shouldn't – shouldn't"
+                ],
+                answer: 1,
+                explanation: "Kita seharusnya (should) menghormati semua orang dan tidak seharusnya (shouldn't) mengejek teman."
+            },
+            {
+                id: 32, unit: "Unit 2", topic: "Poster – Purpose (Stop Bullying)",
+                stimulus: "<strong>[POSTER]</strong><br><strong>STOP BULLYING!</strong><br>Words can hurt. Be a buddy, not a bully. Stand up for kindness at school!",
+                question: "What is the main purpose of the poster?",
+                options: [
+                    "To advertise a new stationary shop.",
+                    "To persuade students to stop bullying and promote kindness.",
+                    "To announce a singing competition.",
+                    "To explain how to make a poster."
+                ],
+                answer: 1,
+                explanation: "Poster bertujuan mengajak siswa menghentikan perundungan (bullying) dan menumbuhkan sikap saling menyayangi."
+            },
+            {
+                id: 33, unit: "Unit 2", topic: "Poster – Imperative / Prohibition",
+                stimulus: "Look at these sentences on a school campaign board:<br>(1) Be kind to everyone.<br>(2) Help your friends in need.<br>(3) Don't spread fake rumors about others!<br>(4) Smile and greet your teachers.",
+                question: "Which sentence expresses a prohibition (kalimat larangan)?",
+                options: [
+                    "Sentence (1)",
+                    "Sentence (2)",
+                    "Sentence (3)",
+                    "Sentence (4)"
+                ],
+                answer: 2,
+                explanation: "Kalimat (3) diawali kata 'Don't...' yang menyatakan larangan untuk tidak menyebarkan rumor palsu."
+            },
+            {
+                id: 34, unit: "Unit 2", topic: "Poster – Applying Values",
+                stimulus: "Based on the 'Stop Bullying – Be a Buddy' poster, you see a new student sitting alone and being laughed at by some kids.",
+                question: "What is the best action that reflects the message of the poster?",
+                options: [
+                    "Join the group and laugh at the new student.",
+                    "Record a video of the incident for social media.",
+                    "Approach the new student kindly, sit with them, and report the bullying to a teacher.",
+                    "Ignore the situation and walk away quickly."
+                ],
+                answer: 2,
+                explanation: "Mendampingi korban dengan ramah serta melaporkannya kepada guru sesuai dengan nilai pesan 'Be a buddy, not a bully'."
+            },
+
+            // --- UNIT 3: LOVE OUR WORLD (35 - 50) ---
+            {
+                id: 35, unit: "Unit 3", topic: "Report Text – Main Idea (Plastic Waste)",
+                stimulus: "Plastic waste has become one of the most serious environmental problems today. Millions of plastic bottles and bags are thrown away every day, polluting rivers and oceans and harming marine animals.",
+                question: "What is the main idea of the paragraph?",
+                options: [
+                    "How to manufacture plastic bottles in factories.",
+                    "The serious environmental problems caused by plastic waste.",
+                    "The history of ocean exploration.",
+                    "Why marine animals love eating plastic."
+                ],
+                answer: 1,
+                explanation: "Kalimat utama paragraf menegaskan bahwa sampah plastik adalah masalah lingkungan serius yang mencemari perairan dan membahayakan hewan laut."
+            },
+            {
+                id: 36, unit: "Unit 3", topic: "Report Text – Detailed Fact",
+                stimulus: "Unlike organic waste that rots in a few weeks, single-use plastic bags can take <strong>up to 500 years</strong> to decompose completely in nature.",
+                question: "How long can single-use plastic bags take to decompose?",
+                options: [
+                    "A few days",
+                    "Two weeks",
+                    "Up to 500 years",
+                    "Exactly 5 years"
+                ],
+                answer: 2,
+                explanation: "Disebutkan secara rinci dalam teks: 'up to 500 years to decompose completely'."
+            },
+            {
+                id: 37, unit: "Unit 3", topic: "Report Text – Cause and Effect",
+                stimulus: "When people litter plastic waste into drainage channels, the waterways become clogged, which leads to severe flooding during heavy rain.",
+                question: "According to the text, what causes severe flooding during heavy rain?",
+                options: [
+                    "Planting too many trees along the river.",
+                    "Clogged drainage channels caused by plastic litter.",
+                    "Using reusable shopping bags.",
+                    "Cleaning the school yard every Friday."
+                ],
+                answer: 1,
+                explanation: "Sebab-akibatnya jelas: sampah plastik menyumbat saluran air (clogged drainage channels) sehingga memicu banjir saat hujan lebat."
+            },
+            {
+                id: 38, unit: "Unit 3", topic: "Report Text – School Action",
+                stimulus: "To reduce plastic waste, SMP Harapan Bangsa requires all students to bring their own <strong>reusable tumblers</strong> and bans single-use plastic straws in the canteen.",
+                question: "What action does the school take to reduce plastic waste?",
+                options: [
+                    "Selling more bottled drinks in the canteen.",
+                    "Requiring students to bring reusable tumblers and banning plastic straws.",
+                    "Burning plastic trash behind the classrooms.",
+                    "Giving free plastic bags every morning."
+                ],
+                answer: 1,
+                explanation: "Sekolah mewajibkan siswa membawa tumbler guna ulang dan melarang sedotan plastik sekali pakai."
+            },
+            {
+                id: 39, unit: "Unit 3", topic: "Report Text – Vocabulary in Context",
+                stimulus: "We must <strong>reduce</strong> our use of disposable plastics to protect the earth.",
+                question: "The word 'reduce' is closest in meaning to...",
+                options: [
+                    "increase",
+                    "cut down / decrease",
+                    "throw away",
+                    "collect"
+                ],
+                answer: 1,
+                explanation: "'Reduce' berarti mengurangi (cut down / decrease)."
+            },
+            {
+                id: 40, unit: "Unit 3", topic: "Waste Bank Table – Highest Week (Numerasi)",
+                stimulus: "<strong>PLASTIC BOTTLE COLLECTION (GRADE VIII)</strong><br>• Week 1: 120 bottles<br>• Week 2: 150 bottles<br>• Week 3: 180 bottles<br>• Week 4: 210 bottles",
+                question: "In which week did students collect the highest number of plastic bottles?",
+                options: [
+                    "Week 1",
+                    "Week 2",
+                    "Week 3",
+                    "Week 4"
+                ],
+                answer: 3,
+                explanation: "Jumlah tertinggi adalah pada Week 4 sebanyak 210 botol."
+            },
+            {
+                id: 41, unit: "Unit 3", topic: "Waste Bank Table – Total Sum (Numerasi)",
+                stimulus: "<strong>PLASTIC BOTTLE COLLECTION</strong><br>Week 1 = 120 | Week 2 = 150 | Week 3 = 180 | Week 4 = 210",
+                question: "What is the total number of plastic bottles collected over the four weeks?",
+                options: [
+                    "620 bottles",
+                    "640 bottles",
+                    "660 bottles",
+                    "680 bottles"
+                ],
+                answer: 2,
+                explanation: "Total = 120 + 150 + 180 + 210 = 660 bottles."
+            },
+            {
+                id: 42, unit: "Unit 3", topic: "Waste Bank Table – Average (Numerasi)",
+                stimulus: "Total plastic bottles collected in 4 weeks = <strong>660 bottles</strong>.",
+                question: "What is the average number of bottles collected per week?",
+                options: [
+                    "155 bottles",
+                    "160 bottles",
+                    "165 bottles",
+                    "170 bottles"
+                ],
+                answer: 2,
+                explanation: "Rata-rata per minggu = 660 ÷ 4 = 165 bottles."
+            },
+            {
+                id: 43, unit: "Unit 3", topic: "Waste Bank Table – Money Value (Numerasi)",
+                stimulus: "The recycling center pays <strong>Rp500 per bottle</strong>. In Week 1 students collected 120 bottles, and in Week 2 they collected 150 bottles.",
+                question: "How much money did the students earn from Week 1 and Week 2 combined?",
+                options: [
+                    "Rp125,000",
+                    "Rp135,000",
+                    "Rp145,000",
+                    "Rp150,000"
+                ],
+                answer: 1,
+                explanation: "Gabungan Week 1 & 2 = 120 + 150 = 270 botol. Nilai uang = 270 × Rp500 = Rp135.000."
+            },
+            {
+                id: 44, unit: "Unit 3", topic: "Waste Bank Table – Percentage Increase (Numerasi)",
+                stimulus: "Plastic bottle collection increased from <strong>120 bottles in Week 1</strong> to <strong>210 bottles in Week 4</strong>.",
+                question: "What is the percentage increase from Week 1 to Week 4?",
+                options: [
+                    "50%",
+                    "65%",
+                    "75%",
+                    "90%"
+                ],
+                answer: 2,
+                explanation: "Kenaikan = 210 − 120 = 90 botol. Persentase kenaikan = (90 ÷ 120) × 100% = 0,75 × 100% = 75%."
+            },
+            {
+                id: 45, unit: "Unit 3", topic: "Procedure Text – Purpose (Plant Pot)",
+                stimulus: "<strong>How to Make a Plant Pot from a Used Plastic Bottle</strong><br>Materials: A 1.5L plastic bottle, scissors, paint, soil, and a small plant.",
+                question: "What is the purpose of the text?",
+                options: [
+                    "To describe different types of garden flowers.",
+                    "To explain the steps to make a plant pot from a used plastic bottle.",
+                    "To persuade people to buy expensive ceramic pots.",
+                    "To tell a funny story about gardening."
+                ],
+                answer: 1,
+                explanation: "Teks prosedur menjelaskan langkah-langkah membuat pot tanaman dari botol plastik bekas."
+            },
+            {
+                id: 46, unit: "Unit 3", topic: "Procedure Text – Next Step",
+                stimulus: "Steps:<br>1. Clean and dry the used plastic bottle.<br>2. Cut the bottle in half using scissors.<br>3. Make three small drainage holes at the bottom.<br>4. Paint the outside of the bottle and let it dry.<br>5. Fill it with soil and plant your seedling.",
+                question: "What should you do right after making three small drainage holes at the bottom?",
+                options: [
+                    "Clean and dry the bottle.",
+                    "Cut the bottle in half.",
+                    "Paint the outside of the bottle and let it dry.",
+                    "Water the plant immediately."
+                ],
+                answer: 2,
+                explanation: "Setelah langkah 3 (membuat lubang drainase), langkah berikutnya adalah langkah 4: mengecat bagian luar botol dan membiarkannya kering."
+            },
+            {
+                id: 47, unit: "Unit 3", topic: "Procedure Text – Reason of Step",
+                stimulus: "Step 3: Make three small drainage holes at the bottom of the plastic bottle before putting soil inside.",
+                question: "Why is it important to make drainage holes at the bottom of the pot?",
+                options: [
+                    "So the pot looks heavier.",
+                    "To allow excess water to flow out so the plant roots do not rot.",
+                    "To make the paint dry faster.",
+                    "So insects can enter the soil easily."
+                ],
+                answer: 1,
+                explanation: "Lubang drainase di dasar pot berfungsi mengalirkan kelebihan air agar akar tanaman tidak membusuk."
+            },
+            {
+                id: 48, unit: "Unit 3", topic: "Procedure Text – Unit Conversion (Numerasi)",
+                stimulus: "To fill 1 recycled plant pot, Rina needs <strong>625 grams</strong> of organic soil.",
+                question: "If Rina wants to make <strong>8 plant pots</strong>, how many <strong>kilograms (kg)</strong> of soil does she need in total?",
+                options: [
+                    "4 kg",
+                    "4.5 kg",
+                    "5 kg",
+                    "5.5 kg"
+                ],
+                answer: 2,
+                explanation: "Total berat = 8 × 625 gram = 5.000 gram. Konversi ke kg: 5.000 ÷ 1.000 = 5 kg."
+            },
+            {
+                id: 49, unit: "Unit 3", topic: "Environmental Suggestion (Should)",
+                stimulus: "Your school yard has many dry leaves and plastic wrappers scattered after break time.",
+                question: "Which sentence gives the best suggestion to keep the school environment clean?",
+                options: [
+                    "We should throw the wrappers under the benches.",
+                    "We should separate organic leaves and plastic waste into the proper bins.",
+                    "We shouldn't care about the school yard.",
+                    "We should burn all the plastic wrappers near the classroom."
+                ],
+                answer: 1,
+                explanation: "Saran yang tepat dan ramah lingkungan adalah memilah sampah organik dan plastik ke tempat sampah sesuai jenisnya."
+            },
+            {
+                id: 50, unit: "Unit 3", topic: "Campaign Speech – Logical Closing",
+                stimulus: "<strong>Speech Excerpt:</strong><br>'Dear friends, our earth is the only home we have. Every single plastic bottle we refuse and every tree we plant makes a real difference for our future...'",
+                question: "Which sentence is the most logical and inspiring closing for this campaign speech?",
+                options: [
+                    "Therefore, let's stop caring about nature and buy more plastic.",
+                    "So, let's start taking small green actions today for a cleaner, healthier planet. Thank you!",
+                    "In conclusion, environmental problems are impossible to solve.",
+                    "Finally, let's wait until next year before cleaning our school."
+                ],
+                answer: 1,
+                explanation: "Kalimat penutup pidato kampanye yang logis merangkum ajakan bertindak nyata mulai hari ini disertai ucapan terima kasih."
+            }
+        ];
+
+        // State Aplikasi
+        const STORAGE_KEY = "englab_grade8_2026_state_v1";
+        let appState = {
+            readModules: [],
+            masteredQuestions: [],
+            bestQuizPercent: 0,
+            theme: "light"
+        };
+
+        let currentQuizSet = [];
+        let currentQuestionIndex = 0;
+        let userAnswers = {};
+
+        function loadState() {
+            try {
+                const raw = localStorage.getItem(STORAGE_KEY);
+                if (raw) {
+                    appState = { ...appState, ...JSON.parse(raw) };
+                }
+            } catch (err) {
+                console.error("Gagal memuat state:", err);
+            }
+            if (appState.theme === "dark") {
+                document.documentElement.classList.add("dark");
+            } else {
+                document.documentElement.classList.remove("dark");
+            }
+        }
+
+        function saveState() {
+            try {
+                localStorage.setItem(STORAGE_KEY, JSON.stringify(appState));
+            } catch (err) {
+                console.error("Gagal menyimpan state:", err);
+            }
+        }
+
+        function calculateMasteryPercent() {
+            const readWeight = (appState.readModules.length / studyModules.length) * 35;
+            const quizWeight = (appState.masteredQuestions.length / quizQuestions.length) * 65;
+            return Math.min(100, Math.round(readWeight + quizWeight));
+        }
+
+        function updateMasteryUI() {
+            const pct = calculateMasteryPercent();
+            document.getElementById("headerMasteryText").textContent = `${pct}%`;
+            document.getElementById("headerMasteryBar").style.width = `${pct}%`;
+
+            document.getElementById("dashMasteryPercent").textContent = `${pct}%`;
+            document.getElementById("dashMasteryBar").style.width = `${pct}%`;
+            document.getElementById("dashReadCount").textContent = `${appState.readModules.length} / ${studyModules.length}`;
+            document.getElementById("dashBestQuiz").textContent = `${appState.bestQuizPercent}%`;
+
+            const badge = document.getElementById("dashBadgeStatus");
+            if (pct >= 90) {
+                badge.textContent = "Tuntas ≥ 90% 🏆";
+                badge.className = "px-2.5 py-0.5 rounded-full text-xs font-bold bg-emerald-300 text-emerald-950";
+            } else if (pct >= 50) {
+                badge.textContent = "Progres Bagus";
+                badge.className = "px-2.5 py-0.5 rounded-full text-xs font-bold bg-sky-300 text-slate-900";
+            } else {
+                badge.textContent = "Mulai Belajar";
+                badge.className = "px-2.5 py-0.5 rounded-full text-xs font-bold bg-amber-300 text-slate-900";
+            }
+
+            renderTopicMap();
+        }
+
+        function switchTab(tabName) {
+            document.querySelectorAll(".tab-panel").forEach(p => p.classList.add("hidden"));
+            const target = document.getElementById(`tab-${tabName}`);
+            if (target) target.classList.remove("hidden");
+
+            document.querySelectorAll(".nav-tab").forEach(btn => {
+                if (btn.dataset.tab === tabName) {
+                    btn.className = "nav-tab active flex items-center gap-2 px-3.5 py-2 rounded-xl text-xs sm:text-sm font-semibold whitespace-nowrap transition bg-indigo-600 text-white shadow-sm";
+                } else {
+                    btn.className = "nav-tab flex items-center gap-2 px-3.5 py-2 rounded-xl text-xs sm:text-sm font-semibold whitespace-nowrap transition text-slate-600 dark:text-slate-300 hover:bg-slate-100 dark:hover:bg-slate-800";
+                }
+            });
+            window.scrollTo({ top: 0, behavior: "smooth" });
+        }
+
+        function filterAndOpenTopic(unitName) {
+            switchTab("materi");
+            document.querySelectorAll(".unit-btn").forEach(b => {
+                if (b.dataset.unit === unitName) {
+                    b.className = "unit-btn active px-3.5 py-1.5 rounded-xl text-xs sm:text-sm font-semibold bg-indigo-600 text-white transition";
+                } else {
+                    b.className = "unit-btn px-3.5 py-1.5 rounded-xl text-xs sm:text-sm font-semibold bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-300 hover:bg-slate-200 dark:hover:bg-slate-700 transition";
+                }
+            });
+            renderMateriCards();
+        }
+
+        function renderTopicMap() {
+            const container = document.getElementById("gridTopicMap");
+            container.innerHTML = studyModules.map(mod => {
+                const isRead = appState.readModules.includes(mod.no);
+                return `
+                    <button type="button" onclick="openModuleCard(${mod.no})" class="text-left p-3.5 rounded-2xl border transition flex flex-col justify-between gap-2 ${isRead ? "border-emerald-400/70 bg-emerald-50/50 dark:bg-emerald-950/20" : "border-slate-200 dark:border-slate-800 bg-slate-50/70 dark:bg-slate-800/40 hover:border-indigo-400"}">
+                        <div class="flex items-center justify-between gap-2">
+                            <span class="text-xs font-extrabold text-indigo-600 dark:text-indigo-400">${mod.unit} • Topik #${mod.no}</span>
+                            <span class="text-[11px] font-semibold px-2 py-0.5 rounded-full ${isRead ? "bg-emerald-100 dark:bg-emerald-900/50 text-emerald-700 dark:text-emerald-300" : "bg-slate-200 dark:bg-slate-700 text-slate-600 dark:text-slate-300"}">
+                                ${isRead ? "Dibaca ✓" : "Pelajari"}
+                            </span>
+                        </div>
+                        <div class="font-bold text-xs sm:text-sm text-slate-800 dark:text-slate-100 line-clamp-2">${mod.title}</div>
+                    </button>
+                `;
+            }).join("");
+        }
+
+        function openModuleCard(no) {
+            if (!appState.readModules.includes(no)) {
+                appState.readModules.push(no);
+                saveState();
+                updateMasteryUI();
+            }
+            filterAndOpenTopic("ALL");
+            setTimeout(() => {
+                const card = document.getElementById(`module-card-${no}`);
+                if (card) {
+                    card.scrollIntoView({ behavior: "smooth", block: "center" });
+                    card.classList.add("ring-2", "ring-indigo-500");
+                    setTimeout(() => card.classList.remove("ring-2", "ring-indigo-500"), 1800);
+                }
+            }, 250);
+        }
+
+        function renderMateriCards() {
+            const activeUnit = document.querySelector(".unit-btn.active")?.dataset.unit || "ALL";
+            const keyword = (document.getElementById("searchMateriInput")?.value || "").toLowerCase().trim();
+            const container = document.getElementById("materiCardsContainer");
+
+            const filtered = studyModules.filter(mod => {
+                const matchUnit = activeUnit === "ALL" || mod.unit === activeUnit;
+                const matchKey = !keyword ||
+                    mod.title.toLowerCase().includes(keyword) ||
+                    mod.summary.toLowerCase().includes(keyword) ||
+                    mod.tip.toLowerCase().includes(keyword);
+                return matchUnit && matchKey;
+            });
+
+            if (filtered.length === 0) {
+                container.innerHTML = `<div class="col-span-full text-center py-10 bg-white dark:bg-slate-900 rounded-2xl border border-slate-200 dark:border-slate-800 text-sm text-slate-500">Materi tidak ditemukan.</div>`;
+                return;
+            }
+
+            container.innerHTML = filtered.map(mod => {
+                const isRead = appState.readModules.includes(mod.no);
+                return `
+                    <article id="module-card-${mod.no}" class="bg-white dark:bg-slate-900 rounded-2xl p-5 border border-slate-200 dark:border-slate-800 shadow-sm flex flex-col justify-between gap-4 transition">
+                        <div class="space-y-3">
+                            <div class="flex items-center justify-between gap-2">
+                                <span class="text-xs font-extrabold px-2.5 py-1 rounded-lg bg-indigo-100 dark:bg-indigo-900/40 text-indigo-700 dark:text-indigo-300">
+                                    ${mod.unit} • Materi #${mod.no}
+                                </span>
+                            </div>
+                            <h3 class="font-display font-bold text-base sm:text-lg text-slate-900 dark:text-white leading-snug">
+                                ${mod.title}
+                            </h3>
+                            <div class="overflow-hidden rounded-xl border border-slate-100 dark:border-slate-800">
+                                ${getTopicSVG(mod.no)}
+                            </div>
+                            <p class="text-sm text-slate-700 dark:text-slate-300 leading-relaxed">
+                                ${mod.summary}
+                            </p>
+                            <div class="p-3 rounded-xl bg-amber-50 dark:bg-amber-950/30 border border-amber-200/70 dark:border-amber-800/50 text-xs text-amber-900 dark:text-amber-200">
+                                <strong>💡 Tips Cepat Hafal:</strong> ${mod.tip}
+                            </div>
+                        </div>
+                        <div class="flex items-center justify-between pt-3 border-t border-slate-100 dark:border-slate-800">
+                            <button type="button" onclick="toggleModuleRead(${mod.no})" class="px-3.5 py-1.5 rounded-xl text-xs font-bold transition ${isRead ? "bg-emerald-600 text-white" : "bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-300 hover:bg-indigo-50 dark:hover:bg-indigo-900/30"}">
+                                ${isRead ? "✓ Sudah Dipelajari" : "Tandai Sudah Dipelajari"}
+                            </button>
+                            <button type="button" onclick="jumpToQuiz(${mod.quizJump})" class="text-xs font-bold text-indigo-600 dark:text-indigo-400 hover:underline">
+                                Latihan Soal →
+                            </button>
+                        </div>
+                    </article>
+                `;
+            }).join("");
+        }
+
+        function toggleModuleRead(no) {
+            const idx = appState.readModules.indexOf(no);
+            if (idx >= 0) {
+                appState.readModules.splice(idx, 1);
+            } else {
+                appState.readModules.push(no);
+            }
+            saveState();
+            updateMasteryUI();
+            renderMateriCards();
+        }
+
+        function jumpToQuiz(questionIndex) {
+            switchTab("kuis");
+            document.getElementById("quizModeSelect").value = "ALL";
+            startQuiz("ALL", questionIndex);
+        }
+
+        // Lab Calculators
+        function updateDurationLab() {
+            const startVal = document.getElementById("startTimeInput").value;
+            const endVal = document.getElementById("endTimeInput").value;
+            if (!startVal || !endVal) return;
+
+            const [sh, sm] = startVal.split(":").map(Number);
+            const [eh, em] = endVal.split(":").map(Number);
+            let diff = (eh * 60 + em) - (sh * 60 + sm);
+            if (diff < 0) diff += 24 * 60;
+
+            const hours = Math.floor(diff / 60);
+            const mins = diff % 60;
+            document.getElementById("durationResultBox").textContent =
+                `Durasi: ${hours} jam ${mins} menit = ${diff} menit`;
+        }
+
+        function updateWeightLab() {
+            const gram = Number(document.getElementById("gramPerPotInput").value) || 0;
+            const count = Number(document.getElementById("potCountInput").value) || 0;
+            const totalGram = gram * count;
+            const totalKg = totalGram / 1000;
+            document.getElementById("weightResultBox").textContent =
+                `Total: ${totalGram.toLocaleString("id-ID")} gram ÷ 1.000 = ${totalKg} kg`;
+        }
+
+        // Kuis Engine
+        function startQuiz(mode = "ALL", jumpIndex = 0) {
+            document.getElementById("quizResultSummary").classList.add("hidden");
+            document.getElementById("quizActiveContainer").classList.remove("hidden");
+
+            let pool = [...quizQuestions];
+            if (mode === "Unit 1" || mode === "Unit 2" || mode === "Unit 3") {
+                pool = pool.filter(q => q.unit === mode);
+            } else if (mode === "QUICK15") {
+                pool = pool.sort(() => Math.random() - 0.5).slice(0, 15);
+            }
+
+            currentQuizSet = pool;
+            currentQuestionIndex = Math.min(Math.max(0, jumpIndex), currentQuizSet.length - 1);
+            userAnswers = {};
+            renderQuestion();
+        }
+
+        function renderQuestion() {
+            const q = currentQuizSet[currentQuestionIndex];
+            if (!q) return;
+
+            const total = currentQuizSet.length;
+            document.getElementById("quizProgressLabel").textContent = `Soal ${currentQuestionIndex + 1} dari ${total} (No. #${q.id})`;
+            document.getElementById("quizProgressBar").style.width = `${((currentQuestionIndex + 1) / total) * 100}%`;
+            document.getElementById("quizTopicTag").textContent = `${q.unit} • ${q.topic}`;
+
+            let correctCount = 0;
+            Object.keys(userAnswers).forEach(idx => {
+                const item = currentQuizSet[Number(idx)];
+                if (item && userAnswers[idx] === item.answer) correctCount++;
+            });
+            const pct = Object.keys(userAnswers).length > 0 ? Math.round((correctCount / total) * 100) : 0;
+            document.getElementById("quizScoreLive").textContent = `Benar: ${correctCount}/${total} (${pct}%)`;
+
+            document.getElementById("quizStimulusBox").innerHTML = q.stimulus;
+            document.getElementById("quizQuestionText").textContent = q.question;
+
+            const optionsList = document.getElementById("quizOptionsList");
+            const chosen = userAnswers[currentQuestionIndex];
+            const letters = ["A", "B", "C", "D"];
+
+            optionsList.innerHTML = q.options.map((optText, i) => {
+                let btnClass = "border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-900 hover:border-indigo-400";
+                if (chosen !== undefined) {
+                    if (i === q.answer) {
+                        btnClass = "border-emerald-500 bg-emerald-50 dark:bg-emerald-950/40 text-emerald-900 dark:text-emerald-200 font-semibold";
+                    } else if (i === chosen && chosen !== q.answer) {
+                        btnClass = "border-rose-500 bg-rose-50 dark:bg-rose-950/40 text-rose-900 dark:text-rose-200";
+                    } else {
+                        btnClass = "border-slate-200 dark:border-slate-800 opacity-65";
+                    }
+                }
+                return `
+                    <button type="button" onclick="selectQuizOption(${i})" class="w-full text-left p-4 rounded-2xl border-2 ${btnClass} transition flex items-start gap-3">
+                        <span class="w-7 h-7 rounded-lg bg-slate-100 dark:bg-slate-800 flex items-center justify-center text-xs font-extrabold shrink-0 mt-0.5">${letters[i]}</span>
+                        <span class="text-sm sm:text-base leading-snug">${optText}</span>
+                    </button>
+                `;
+            }).join("");
+
+            const expBox = document.getElementById("quizExplanationBox");
+            if (chosen !== undefined) {
+                const isCorrect = chosen === q.answer;
+                expBox.classList.remove("hidden");
+                expBox.className = isCorrect
+                    ? "p-4 sm:p-5 rounded-2xl border border-emerald-300 dark:border-emerald-700 bg-emerald-50/80 dark:bg-emerald-950/30 text-sm leading-relaxed space-y-1.5"
+                    : "p-4 sm:p-5 rounded-2xl border border-rose-300 dark:border-rose-700 bg-rose-50/80 dark:bg-rose-950/30 text-sm leading-relaxed space-y-1.5";
+                expBox.innerHTML = `
+                    <div class="font-bold ${isCorrect ? "text-emerald-700 dark:text-emerald-300" : "text-rose-700 dark:text-rose-300"}">
+                        ${isCorrect ? "✓ Correct! Jawaban Tepat" : "✕ Kurang Tepat — Cek Pembahasannya"}
+                    </div>
+                    <p class="text-slate-700 dark:text-slate-200">${q.explanation}</p>
+                `;
+            } else {
+                expBox.classList.add("hidden");
+            }
+
+            document.getElementById("prevQuestionBtn").disabled = currentQuestionIndex === 0;
+            const nextBtn = document.getElementById("nextQuestionBtn");
+            nextBtn.textContent = currentQuestionIndex === total - 1 ? "Selesai & Lihat Skor ✓" : "Soal Berikutnya →";
+        }
+
+        function selectQuizOption(optionIndex) {
+            userAnswers[currentQuestionIndex] = optionIndex;
+            const q = currentQuizSet[currentQuestionIndex];
+            if (optionIndex === q.answer && !appState.masteredQuestions.includes(q.id)) {
+                appState.masteredQuestions.push(q.id);
+                saveState();
+                updateMasteryUI();
+            }
+            renderQuestion();
+        }
+
+        function finishQuiz() {
+            const total = currentQuizSet.length;
+            let correctCount = 0;
+            currentQuizSet.forEach((q, idx) => {
+                if (userAnswers[idx] === q.answer) correctCount++;
+            });
+
+            const scorePct = Math.round((correctCount / total) * 100);
+            if (scorePct > appState.bestQuizPercent) {
+                appState.bestQuizPercent = scorePct;
+            }
+            saveState();
+            updateMasteryUI();
+
+            document.getElementById("quizActiveContainer").classList.add("hidden");
+            const summaryBox = document.getElementById("quizResultSummary");
+            summaryBox.classList.remove("hidden");
+
+            document.getElementById("resultScoreText").textContent =
+                `Skor Akhir: ${scorePct}% (${correctCount} benar dari ${total} soal)`;
+
+            const msgBox = document.getElementById("resultMessageBox");
+            if (scorePct >= 90) {
+                document.getElementById("resultEmoji").textContent = "🌟";
+                document.getElementById("resultTitle").textContent = "Awesome! Target ≥ 90% Tercapai!";
+                msgBox.className = "max-w-2xl mx-auto p-4 rounded-2xl bg-emerald-100 dark:bg-emerald-900/40 text-emerald-900 dark:text-emerald-200 text-sm leading-relaxed";
+                msgBox.textContent = "Pemahaman Bahasa Inggris kamu untuk materi Independence Day, Kindness Begins With Me, dan Love Our World sudah sangat siap menghadapi ujian!";
+            } else {
+                document.getElementById("resultEmoji").textContent = "📘";
+                document.getElementById("resultTitle").textContent = "Ayo Tingkatkan Lagi Hingga ≥ 90%!";
+                msgBox.className = "max-w-2xl mx-auto p-4 rounded-2xl bg-amber-100 dark:bg-amber-900/40 text-amber-900 dark:text-amber-200 text-sm leading-relaxed";
+                msgBox.textContent = "Tinjau kembali kartu materi bergambar dan tips cepat di tab Materi, lalu ulangi latihan per unit untuk memantapkan setiap konsep.";
+            }
+        }
+
+        document.addEventListener("DOMContentLoaded", () => {
+            loadState();
+            updateMasteryUI();
+            renderMateriCards();
+            updateDurationLab();
+            updateWeightLab();
+            startQuiz("ALL", 0);
+
+            document.querySelectorAll(".nav-tab").forEach(btn => {
+                btn.addEventListener("click", () => switchTab(btn.dataset.tab));
+            });
+
+            document.getElementById("themeToggleBtn").addEventListener("click", () => {
+                const isDark = document.documentElement.classList.toggle("dark");
+                appState.theme = isDark ? "dark" : "light";
+                saveState();
+            });
+
+            document.querySelectorAll(".unit-btn").forEach(btn => {
+                btn.addEventListener("click", () => filterAndOpenTopic(btn.dataset.unit));
+            });
+
+            document.getElementById("searchMateriInput").addEventListener("input", renderMateriCards);
+
+            document.getElementById("startTimeInput").addEventListener("input", updateDurationLab);
+            document.getElementById("endTimeInput").addEventListener("input", updateDurationLab);
+            document.getElementById("gramPerPotInput").addEventListener("input", updateWeightLab);
+            document.getElementById("potCountInput").addEventListener("input", updateWeightLab);
+
+            document.getElementById("startQuizBtn").addEventListener("click", () => {
+                startQuiz(document.getElementById("quizModeSelect").value, 0);
+            });
+
+            document.getElementById("retryQuizBtn").addEventListener("click", () => {
+                startQuiz(document.getElementById("quizModeSelect").value, 0);
+            });
+
+            document.getElementById("prevQuestionBtn").addEventListener("click", () => {
+                if (currentQuestionIndex > 0) {
+                    currentQuestionIndex--;
+                    renderQuestion();
+                }
+            });
+
+            document.getElementById("nextQuestionBtn").addEventListener("click", () => {
+                if (currentQuestionIndex < currentQuizSet.length - 1) {
+                    currentQuestionIndex++;
+                    renderQuestion();
+                } else {
+                    finishQuiz();
+                }
+            });
+        });
+    </script>
+</body>
+</html>
