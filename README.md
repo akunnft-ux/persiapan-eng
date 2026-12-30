@@ -1,39 +1,39 @@
-# EngLab Grade 8 — Belajar & Kuis Bahasa Inggris
+# EngLab Grade 8 — English Learning & Quiz
 
-Aplikasi web statis untuk persiapan **ujian Bahasa Inggris Kelas VIII Semester Ganjil 2026/2027**. Seluruh konten berjalan di sisi klien (tanpa backend) dan progres belajar disimpan otomatis di `localStorage` peramban.
+A static web app for **Grade 8 Odd Semester 2026/2027 English exam preparation**. All content runs client-side (no backend) and learning progress is automatically saved in the browser's `localStorage`.
 
-## Fitur
+## Features
 
-- **Dashboard** — ringkasan 3 unit utama, peta 15 topik, dan progres menuju target ≥ 90%.
-- **Materi Interaktif** — 15 kartu topik bergambar dengan ringkasan dan tips cepat, dilengkapi filter unit serta pencarian.
-- **Lab Praktik** — grammar booster (Simple Past, Present Continuous, Should/Shouldn't), kalkulator durasi kegiatan, dan konversi gram → kilogram.
-- **Kuis Ujian** — 50 soal berpembahasan yang terbagi ke Unit 1 (soal 1–17), Unit 2 (18–34), dan Unit 3 (35–50); tersedia mode per unit, 15 soal acak, atau semua soal.
-- **Mode gelap/terang** dan tata letak responsif (mobile-first).
-- **Tanpa build step** — satu file `index.html`, siap di-hosting statis.
+- **Dashboard** — summary of 3 main units, map of 15 topics, and progress toward the ≥ 90% target.
+- **Interactive Material** — 15 illustrated topic cards with summaries and quick tips, plus unit filters and search.
+- **Practice Lab** — grammar booster (Simple Past, Present Continuous, Should/Shouldn't), activity duration calculator, and grams → kilograms converter.
+- **Exam Quiz** — 50 questions with explanations divided into Unit 1 (questions 1–17), Unit 2 (18–34), and Unit 3 (35–50); available per unit, 15 random questions, or all questions.
+- **Dark/light mode** and responsive layout (mobile-first).
+- **No build step** — a single `index.html` file, ready for static hosting.
 
-## Menjalankan Secara Lokal
+## Running Locally
 
-Tidak butuh Node.js atau proses build. Jalankan server statis dari folder ini:
+No Node.js or build process needed. Run a static server from this folder:
 
 ```bash
 cd persiapan-eng
 python3 -m http.server 8080
 ```
 
-Buka <http://localhost:8080/>.
+Open <http://localhost:8080/>.
 
-> Membuka `index.html` langsung lewat `file://` juga bisa, tetapi server lokal lebih mendekati kondisi hosting dan menghindari batasan peramban tertentu.
+> Opening `index.html` directly via `file://` also works, but a local server more closely matches hosting conditions and avoids certain browser restrictions.
 
-## Deploy ke GitHub Pages
+## Deploy to GitHub Pages
 
-1. Push folder ini ke branch `main`.
-2. Buka **Settings → Pages**, pilih **Deploy from a branch**.
-3. Pilih branch `main` dan folder `/ (root)`, lalu **Save**.
-4. Situs tersedia di `https://<username>.github.io/persiapan-eng/`.
+1. Push this folder to the `main` branch.
+2. Open **Settings → Pages**, select **Deploy from a branch**.
+3. Choose branch `main` and folder `/ (root)`, then **Save**.
+4. The site is available at `https://<username>.github.io/persiapan-eng/`.
 
-File `.nojekyll` sudah disertakan agar GitHub Pages tidak memproses situs dengan Jekyll.
+A `.nojekyll` file is included so GitHub Pages does not process the site with Jekyll.
 
-### Push pertama (contoh)
+### First push (example)
 
 ```bash
 cd persiapan-eng
@@ -44,24 +44,24 @@ git remote add origin https://github.com/<username>/persiapan-eng.git
 git push -u origin main
 ```
 
-### Catatan: deploy otomatis via GitHub Actions
+### Note: automatic deployment via GitHub Actions
 
-Alternatifnya, GitHub Pages dapat menerbitkan situs lewat Actions setiap push ke `main`. Namun Personal Access Token yang dipakai untuk push harus memiliki scope `workflow`, karena GitHub menolak push file di `.github/workflows/` tanpa scope tersebut. Untuk kesederhanaan, proyek ini memakai deploy dari branch.
+Alternatively, GitHub Pages can publish the site via Actions on every push to `main`. However, the Personal Access Token used to push must have the `workflow` scope, because GitHub rejects pushes to files in `.github/workflows/` without it. For simplicity, this project uses branch deployment.
 
-## Struktur Proyek
+## Project Structure
 
 ```
 persiapan-eng/
-├── .nojekyll                      # matikan pemrosesan Jekyll
+├── .nojekyll                      # disable Jekyll processing
 ├── .gitignore
 ├── LICENSE
 ├── README.md
-└── index.html                     # seluruh aplikasi (HTML + CSS + JS)
+└── index.html                     # entire app (HTML + CSS + JS)
 ```
 
-## Catatan Teknis
+## Technical Notes
 
-- Tailwind CSS dimuat dari CDN (`cdn.tailwindcss.com`) dan font dari Google Fonts, sehingga halaman memerlukan koneksi internet saat pertama kali dibuka.
-- Semua data materi dan 50 soal tertanam di dalam `index.html`; tidak ada API atau database.
-- Progres disimpan di `localStorage` dengan kunci `englab_grade8_2026_state_v1`. Menghapus data situs di peramban akan mengatur ulang progres.
-- Semua aset inti bersifat relatif/inline, sehingga aman di-host pada sub-path seperti `/<nama-repo>/`.
+- Tailwind CSS is loaded from a CDN (`cdn.tailwindcss.com`) and fonts from Google Fonts, so the page needs an internet connection on first load.
+- All material data and the 50 questions are embedded in `index.html`; there is no API or database.
+- Progress is stored in `localStorage` under `englab_grade8_2026_state_v1`. Clearing site data in the browser resets progress.
+- All core assets are relative/inline, so it is safe to host on a subpath like `/<repo-name>/`.
